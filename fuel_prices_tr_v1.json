@@ -1,6 +1,6 @@
 {
-  "version": "fuel-v2-2026-10-31",
-  "lastUpdated": "2026-10-31T21:00:00Z",
+  "version": "fuel-v2-2026-12-02",
+  "lastUpdated": "2026-12-02T21:00:00Z",
   "currency": "TRY",
   "source": "OPET public fuel price API",
   "sourceUrl": "https://www.opet.com.tr/akaryakit-fiyatlari",
@@ -16,43 +16,43 @@
       "provinceName": "ADANA",
       "districtCode": "001001",
       "districtName": "MERKEZ",
-      "gasoline": 82.25,
-      "diesel": 102.33,
+      "gasoline": 74.48,
+      "diesel": 93.24,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.25
+          "amount": 74.48
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.66
+          "amount": 77.61
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.33
+          "amount": 93.24
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.33
+          "amount": 93.24
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.55
+          "amount": 61.43
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.92
+          "amount": 47.21
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.71
+          "amount": 43.89
         }
       }
     },
@@ -61,43 +61,43 @@
       "provinceName": "ADIYAMAN",
       "districtCode": "002001",
       "districtName": "MERKEZ",
-      "gasoline": 82.59,
-      "diesel": 102.7,
+      "gasoline": 74.82,
+      "diesel": 93.61,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.59
+          "amount": 74.82
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.69
+          "amount": 77.64
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.7
+          "amount": 93.61
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.7
+          "amount": 93.61
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.58
+          "amount": 61.46
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.95
+          "amount": 47.24
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.73
+          "amount": 43.91
         }
       }
     },
@@ -106,43 +106,43 @@
       "provinceName": "AFYONKARAHİSAR",
       "districtCode": "003001",
       "districtName": "MERKEZ",
-      "gasoline": 82.52,
-      "diesel": 102.75,
+      "gasoline": 74.75,
+      "diesel": 93.66,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.52
+          "amount": 74.75
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.62
+          "amount": 77.57
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.75
+          "amount": 93.66
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.75
+          "amount": 93.66
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.51
+          "amount": 61.39
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.87
+          "amount": 47.16
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.7
+          "amount": 43.88
         }
       }
     },
@@ -151,43 +151,43 @@
       "provinceName": "AĞRI",
       "districtCode": "004001",
       "districtName": "MERKEZ",
-      "gasoline": 82.96,
-      "diesel": 103.07,
+      "gasoline": 75.19,
+      "diesel": 93.98,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.96
+          "amount": 75.19
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.75
+          "amount": 77.7
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 103.07
+          "amount": 93.98
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 103.07
+          "amount": 93.98
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.61
+          "amount": 61.49
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.93
+          "amount": 47.22
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.76
+          "amount": 43.94
         }
       }
     },
@@ -196,43 +196,43 @@
       "provinceName": "AKSARAY",
       "districtCode": "068001",
       "districtName": "MERKEZ",
-      "gasoline": 82.32,
-      "diesel": 102.4,
+      "gasoline": 74.55,
+      "diesel": 93.31,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.32
+          "amount": 74.55
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.62
+          "amount": 77.57
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.4
+          "amount": 93.31
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.4
+          "amount": 93.31
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.53
+          "amount": 61.41
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.9
+          "amount": 47.19
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.68
+          "amount": 43.86
         }
       }
     },
@@ -241,43 +241,43 @@
       "provinceName": "AMASYA",
       "districtCode": "005001",
       "districtName": "MERKEZ",
-      "gasoline": 82.01,
-      "diesel": 102.08,
+      "gasoline": 74.24,
+      "diesel": 92.99,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.01
+          "amount": 74.24
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.63
+          "amount": 77.58
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.08
+          "amount": 92.99
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.08
+          "amount": 92.99
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.52
+          "amount": 61.4
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.87
+          "amount": 47.16
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.68
+          "amount": 43.86
         }
       }
     },
@@ -286,43 +286,43 @@
       "provinceName": "ANKARA",
       "districtCode": "006001",
       "districtName": "MERKEZ",
-      "gasoline": 81.41,
-      "diesel": 101.5,
+      "gasoline": 73.64,
+      "diesel": 92.41,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 81.41
+          "amount": 73.64
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.61
+          "amount": 77.56
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 101.5
+          "amount": 92.41
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 101.5
+          "amount": 92.41
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.51
+          "amount": 61.39
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.83
+          "amount": 47.12
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.67
+          "amount": 43.85
         }
       }
     },
@@ -331,43 +331,43 @@
       "provinceName": "ANTALYA",
       "districtCode": "007001",
       "districtName": "MERKEZ",
-      "gasoline": 82.66,
-      "diesel": 102.81,
+      "gasoline": 74.89,
+      "diesel": 93.72,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.66
+          "amount": 74.89
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.65
+          "amount": 77.6
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.81
+          "amount": 93.72
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.81
+          "amount": 93.72
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.52
+          "amount": 61.4
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.85
+          "amount": 47.14
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.71
+          "amount": 43.89
         }
       }
     },
@@ -376,43 +376,43 @@
       "provinceName": "ARDAHAN",
       "districtCode": "075002",
       "districtName": "MERKEZ",
-      "gasoline": 82.48,
-      "diesel": 102.6,
+      "gasoline": 74.71,
+      "diesel": 93.51,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.48
+          "amount": 74.71
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.73
+          "amount": 77.68
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.6
+          "amount": 93.51
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.6
+          "amount": 93.51
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.6
+          "amount": 61.48
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.9
+          "amount": 47.19
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.76
+          "amount": 43.94
         }
       }
     },
@@ -421,43 +421,43 @@
       "provinceName": "ARTVİN",
       "districtCode": "008001",
       "districtName": "MERKEZ",
-      "gasoline": 82.31,
-      "diesel": 102.41,
+      "gasoline": 74.54,
+      "diesel": 93.32,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.31
+          "amount": 74.54
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.72
+          "amount": 77.67
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.41
+          "amount": 93.32
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.41
+          "amount": 93.32
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.58
+          "amount": 61.46
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.88
+          "amount": 47.17
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.74
+          "amount": 43.92
         }
       }
     },
@@ -466,43 +466,43 @@
       "provinceName": "AYDIN",
       "districtCode": "009001",
       "districtName": "MERKEZ",
-      "gasoline": 81.91,
-      "diesel": 102.04,
+      "gasoline": 74.14,
+      "diesel": 92.95,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 81.91
+          "amount": 74.14
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.6
+          "amount": 77.55
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.04
+          "amount": 92.95
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.04
+          "amount": 92.95
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.49
+          "amount": 61.37
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.84
+          "amount": 47.13
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.73
+          "amount": 43.91
         }
       }
     },
@@ -511,43 +511,43 @@
       "provinceName": "BALIKESİR",
       "districtCode": "010001",
       "districtName": "MERKEZ",
-      "gasoline": 82.01,
-      "diesel": 102.13,
+      "gasoline": 74.24,
+      "diesel": 93.04,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.01
+          "amount": 74.24
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.6
+          "amount": 77.55
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.13
+          "amount": 93.04
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.13
+          "amount": 93.04
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.49
+          "amount": 61.37
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.84
+          "amount": 47.13
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.72
+          "amount": 43.9
         }
       }
     },
@@ -556,43 +556,43 @@
       "provinceName": "BARTIN",
       "districtCode": "074001",
       "districtName": "MERKEZ",
-      "gasoline": 81.73,
-      "diesel": 101.63,
+      "gasoline": 73.96,
+      "diesel": 92.54,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 81.73
+          "amount": 73.96
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.62
+          "amount": 77.57
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 101.63
+          "amount": 92.54
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 101.63
+          "amount": 92.54
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.51
+          "amount": 61.39
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.87
+          "amount": 47.16
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.69
+          "amount": 43.87
         }
       }
     },
@@ -601,43 +601,43 @@
       "provinceName": "BATMAN",
       "districtCode": "072001",
       "districtName": "MERKEZ",
-      "gasoline": 82.89,
-      "diesel": 103.08,
+      "gasoline": 75.12,
+      "diesel": 93.99,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.89
+          "amount": 75.12
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.72
+          "amount": 77.67
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 103.08
+          "amount": 93.99
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 103.08
+          "amount": 93.99
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.61
+          "amount": 61.49
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.94
+          "amount": 47.23
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.75
+          "amount": 43.93
         }
       }
     },
@@ -646,43 +646,43 @@
       "provinceName": "BAYBURT",
       "districtCode": "069001",
       "districtName": "MERKEZ",
-      "gasoline": 82.18,
-      "diesel": 102.29,
+      "gasoline": 74.41,
+      "diesel": 93.2,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.18
+          "amount": 74.41
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.71
+          "amount": 77.66
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.29
+          "amount": 93.2
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.29
+          "amount": 93.2
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.58
+          "amount": 61.46
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.88
+          "amount": 47.17
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.73
+          "amount": 43.91
         }
       }
     },
@@ -691,43 +691,43 @@
       "provinceName": "BİLECİK",
       "districtCode": "011001",
       "districtName": "MERKEZ",
-      "gasoline": 81.38,
-      "diesel": 101.25,
+      "gasoline": 73.61,
+      "diesel": 92.16,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 81.38
+          "amount": 73.61
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.6
+          "amount": 77.55
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 101.25
+          "amount": 92.16
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 101.25
+          "amount": 92.16
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.49
+          "amount": 61.37
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.84
+          "amount": 47.13
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.7
+          "amount": 43.88
         }
       }
     },
@@ -736,43 +736,43 @@
       "provinceName": "BİNGÖL",
       "districtCode": "012001",
       "districtName": "MERKEZ",
-      "gasoline": 82.98,
-      "diesel": 103.17,
+      "gasoline": 75.21,
+      "diesel": 94.08,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.98
+          "amount": 75.21
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.71
+          "amount": 77.66
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 103.17
+          "amount": 94.08
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 103.17
+          "amount": 94.08
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.6
+          "amount": 61.48
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.95
+          "amount": 47.24
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.74
+          "amount": 43.92
         }
       }
     },
@@ -781,43 +781,43 @@
       "provinceName": "BİTLİS",
       "districtCode": "013002",
       "districtName": "MERKEZ",
-      "gasoline": 83.03,
-      "diesel": 103.23,
+      "gasoline": 75.26,
+      "diesel": 94.14,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 83.03
+          "amount": 75.26
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.73
+          "amount": 77.68
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 103.23
+          "amount": 94.14
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 103.23
+          "amount": 94.14
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.61
+          "amount": 61.49
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.96
+          "amount": 47.25
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.76
+          "amount": 43.94
         }
       }
     },
@@ -826,43 +826,43 @@
       "provinceName": "BOLU",
       "districtCode": "014001",
       "districtName": "MERKEZ",
-      "gasoline": 81.5,
-      "diesel": 101.37,
+      "gasoline": 73.73,
+      "diesel": 92.28,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 81.5
+          "amount": 73.73
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.6
+          "amount": 77.55
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 101.37
+          "amount": 92.28
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 101.37
+          "amount": 92.28
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.49
+          "amount": 61.37
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.85
+          "amount": 47.14
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.68
+          "amount": 43.86
         }
       }
     },
@@ -871,43 +871,43 @@
       "provinceName": "BURDUR",
       "districtCode": "015001",
       "districtName": "MERKEZ",
-      "gasoline": 82.47,
-      "diesel": 102.65,
+      "gasoline": 74.7,
+      "diesel": 93.56,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.47
+          "amount": 74.7
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.63
+          "amount": 77.58
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.65
+          "amount": 93.56
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.65
+          "amount": 93.56
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.51
+          "amount": 61.39
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.86
+          "amount": 47.15
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.71
+          "amount": 43.89
         }
       }
     },
@@ -916,43 +916,43 @@
       "provinceName": "BURSA",
       "districtCode": "016001",
       "districtName": "MERKEZ",
-      "gasoline": 81.5,
-      "diesel": 101.39,
+      "gasoline": 73.73,
+      "diesel": 92.3,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 81.5
+          "amount": 73.73
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.59
+          "amount": 77.54
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 101.39
+          "amount": 92.3
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 101.39
+          "amount": 92.3
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.48
+          "amount": 61.36
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.84
+          "amount": 47.13
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.71
+          "amount": 43.89
         }
       }
     },
@@ -961,43 +961,43 @@
       "provinceName": "ÇANAKKALE",
       "districtCode": "017001",
       "districtName": "MERKEZ",
-      "gasoline": 82.07,
-      "diesel": 102.17,
+      "gasoline": 74.3,
+      "diesel": 93.08,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.07
+          "amount": 74.3
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.61
+          "amount": 77.56
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.17
+          "amount": 93.08
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.17
+          "amount": 93.08
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.49
+          "amount": 61.37
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.86
+          "amount": 47.15
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.73
+          "amount": 43.91
         }
       }
     },
@@ -1006,43 +1006,43 @@
       "provinceName": "ÇANKIRI",
       "districtCode": "018001",
       "districtName": "MERKEZ",
-      "gasoline": 81.82,
-      "diesel": 101.91,
+      "gasoline": 74.05,
+      "diesel": 92.82,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 81.82
+          "amount": 74.05
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.61
+          "amount": 77.56
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 101.91
+          "amount": 92.82
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 101.91
+          "amount": 92.82
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.5
+          "amount": 61.38
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.84
+          "amount": 47.13
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.67
+          "amount": 43.85
         }
       }
     },
@@ -1051,43 +1051,43 @@
       "provinceName": "ÇORUM",
       "districtCode": "019001",
       "districtName": "MERKEZ",
-      "gasoline": 82.02,
-      "diesel": 102.08,
+      "gasoline": 74.25,
+      "diesel": 92.99,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.02
+          "amount": 74.25
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.62
+          "amount": 77.57
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.08
+          "amount": 92.99
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.08
+          "amount": 92.99
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.52
+          "amount": 61.4
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.85
+          "amount": 47.14
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.68
+          "amount": 43.86
         }
       }
     },
@@ -1096,43 +1096,43 @@
       "provinceName": "DENİZLİ",
       "districtCode": "020001",
       "districtName": "MERKEZ",
-      "gasoline": 82.17,
-      "diesel": 102.32,
+      "gasoline": 74.4,
+      "diesel": 93.23,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.17
+          "amount": 74.4
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.61
+          "amount": 77.56
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.32
+          "amount": 93.23
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.32
+          "amount": 93.23
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.5
+          "amount": 61.38
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.85
+          "amount": 47.14
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.71
+          "amount": 43.89
         }
       }
     },
@@ -1141,43 +1141,43 @@
       "provinceName": "DİYARBAKIR",
       "districtCode": "021001",
       "districtName": "MERKEZ",
-      "gasoline": 82.88,
-      "diesel": 103.08,
+      "gasoline": 75.11,
+      "diesel": 93.99,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.88
+          "amount": 75.11
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.71
+          "amount": 77.66
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 103.08
+          "amount": 93.99
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 103.08
+          "amount": 93.99
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.59
+          "amount": 61.47
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.93
+          "amount": 47.22
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.74
+          "amount": 43.92
         }
       }
     },
@@ -1186,43 +1186,43 @@
       "provinceName": "DÜZCE",
       "districtCode": "081001",
       "districtName": "MERKEZ",
-      "gasoline": 81.34,
-      "diesel": 101.22,
+      "gasoline": 73.57,
+      "diesel": 92.13,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 81.34
+          "amount": 73.57
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.58
+          "amount": 77.53
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 101.22
+          "amount": 92.13
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 101.22
+          "amount": 92.13
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.49
+          "amount": 61.37
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.84
+          "amount": 47.13
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.7
+          "amount": 43.88
         }
       }
     },
@@ -1231,43 +1231,43 @@
       "provinceName": "EDİRNE",
       "districtCode": "022003",
       "districtName": "MERKEZ",
-      "gasoline": 81.54,
-      "diesel": 101.65,
+      "gasoline": 73.77,
+      "diesel": 92.56,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 81.54
+          "amount": 73.77
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.61
+          "amount": 77.56
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 101.65
+          "amount": 92.56
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 101.65
+          "amount": 92.56
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.5
+          "amount": 61.38
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.9
+          "amount": 47.19
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.74
+          "amount": 43.92
         }
       }
     },
@@ -1276,43 +1276,43 @@
       "provinceName": "ELAZIĞ",
       "districtCode": "023001",
       "districtName": "MERKEZ",
-      "gasoline": 83.03,
-      "diesel": 103.21,
+      "gasoline": 75.26,
+      "diesel": 94.12,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 83.03
+          "amount": 75.26
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.69
+          "amount": 77.64
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 103.21
+          "amount": 94.12
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 103.21
+          "amount": 94.12
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.59
+          "amount": 61.47
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.98
+          "amount": 47.27
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.73
+          "amount": 43.91
         }
       }
     },
@@ -1321,43 +1321,43 @@
       "provinceName": "ERZİNCAN",
       "districtCode": "024001",
       "districtName": "MERKEZ",
-      "gasoline": 82.42,
-      "diesel": 102.53,
+      "gasoline": 74.65,
+      "diesel": 93.44,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.42
+          "amount": 74.65
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.72
+          "amount": 77.67
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.53
+          "amount": 93.44
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.53
+          "amount": 93.44
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.58
+          "amount": 61.46
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.89
+          "amount": 47.18
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.73
+          "amount": 43.91
         }
       }
     },
@@ -1366,43 +1366,43 @@
       "provinceName": "ERZURUM",
       "districtCode": "025001",
       "districtName": "MERKEZ",
-      "gasoline": 82.47,
-      "diesel": 102.59,
+      "gasoline": 74.7,
+      "diesel": 93.5,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.47
+          "amount": 74.7
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.73
+          "amount": 77.68
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.59
+          "amount": 93.5
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.59
+          "amount": 93.5
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.59
+          "amount": 61.47
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.9
+          "amount": 47.19
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.74
+          "amount": 43.92
         }
       }
     },
@@ -1411,43 +1411,43 @@
       "provinceName": "ESKİŞEHİR",
       "districtCode": "026001",
       "districtName": "MERKEZ",
-      "gasoline": 81.69,
-      "diesel": 101.58,
+      "gasoline": 73.92,
+      "diesel": 92.49,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 81.69
+          "amount": 73.92
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.61
+          "amount": 77.56
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 101.58
+          "amount": 92.49
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 101.58
+          "amount": 92.49
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.49
+          "amount": 61.37
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.86
+          "amount": 47.15
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.69
+          "amount": 43.87
         }
       }
     },
@@ -1456,43 +1456,43 @@
       "provinceName": "GAZİANTEP",
       "districtCode": "027001",
       "districtName": "MERKEZ",
-      "gasoline": 82.39,
-      "diesel": 102.46,
+      "gasoline": 74.62,
+      "diesel": 93.37,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.39
+          "amount": 74.62
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.68
+          "amount": 77.63
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.46
+          "amount": 93.37
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.46
+          "amount": 93.37
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.58
+          "amount": 61.46
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.93
+          "amount": 47.22
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.72
+          "amount": 43.9
         }
       }
     },
@@ -1501,43 +1501,43 @@
       "provinceName": "GİRESUN",
       "districtCode": "028001",
       "districtName": "MERKEZ",
-      "gasoline": 82.23,
-      "diesel": 102.35,
+      "gasoline": 74.46,
+      "diesel": 93.26,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.23
+          "amount": 74.46
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.71
+          "amount": 77.66
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.35
+          "amount": 93.26
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.35
+          "amount": 93.26
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.55
+          "amount": 61.43
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.87
+          "amount": 47.16
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.71
+          "amount": 43.89
         }
       }
     },
@@ -1546,43 +1546,43 @@
       "provinceName": "GÜMÜŞHANE",
       "districtCode": "029002",
       "districtName": "MERKEZ",
-      "gasoline": 82.19,
-      "diesel": 102.29,
+      "gasoline": 74.42,
+      "diesel": 93.2,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.19
+          "amount": 74.42
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.7
+          "amount": 77.65
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.29
+          "amount": 93.2
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.29
+          "amount": 93.2
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.57
+          "amount": 61.45
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.87
+          "amount": 47.16
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.72
+          "amount": 43.9
         }
       }
     },
@@ -1591,43 +1591,43 @@
       "provinceName": "HAKKARİ",
       "districtCode": "030002",
       "districtName": "MERKEZ",
-      "gasoline": 83.04,
-      "diesel": 103.23,
+      "gasoline": 75.27,
+      "diesel": 94.14,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 83.04
+          "amount": 75.27
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.77
+          "amount": 77.72
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 103.23
+          "amount": 94.14
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 103.23
+          "amount": 94.14
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.79
+          "amount": 61.67
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 57.17
+          "amount": 47.46
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.94
+          "amount": 44.12
         }
       }
     },
@@ -1636,43 +1636,43 @@
       "provinceName": "HATAY",
       "districtCode": "031001",
       "districtName": "MERKEZ",
-      "gasoline": 82.15,
-      "diesel": 102.25,
+      "gasoline": 74.38,
+      "diesel": 93.16,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.15
+          "amount": 74.38
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.69
+          "amount": 77.64
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.25
+          "amount": 93.16
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.25
+          "amount": 93.16
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.57
+          "amount": 61.45
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.91
+          "amount": 47.2
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.72
+          "amount": 43.9
         }
       }
     },
@@ -1681,43 +1681,43 @@
       "provinceName": "IĞDIR",
       "districtCode": "076001",
       "districtName": "MERKEZ",
-      "gasoline": 82.96,
-      "diesel": 103.06,
+      "gasoline": 75.19,
+      "diesel": 93.97,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.96
+          "amount": 75.19
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.77
+          "amount": 77.72
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 103.06
+          "amount": 93.97
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 103.06
+          "amount": 93.97
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.61
+          "amount": 61.49
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.95
+          "amount": 47.24
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.77
+          "amount": 43.95
         }
       }
     },
@@ -1726,43 +1726,43 @@
       "provinceName": "ISPARTA",
       "districtCode": "032001",
       "districtName": "MERKEZ",
-      "gasoline": 82.52,
-      "diesel": 102.71,
+      "gasoline": 74.75,
+      "diesel": 93.62,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.52
+          "amount": 74.75
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.64
+          "amount": 77.59
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.71
+          "amount": 93.62
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.71
+          "amount": 93.62
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.52
+          "amount": 61.4
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.87
+          "amount": 47.16
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.7
+          "amount": 43.88
         }
       }
     },
@@ -1771,43 +1771,43 @@
       "provinceName": "İSTANBUL ANADOLU",
       "districtCode": "034002",
       "districtName": "ANADOLU_Y_MERKEZ",
-      "gasoline": 80.26,
-      "diesel": 100.31,
+      "gasoline": 72.49,
+      "diesel": 91.22,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 80.26
+          "amount": 72.49
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.59
+          "amount": 77.54
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 100.31
+          "amount": 91.22
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 100.31
+          "amount": 91.22
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.48
+          "amount": 61.36
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.92
+          "amount": 47.21
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.71
+          "amount": 43.89
         }
       }
     },
@@ -1816,43 +1816,43 @@
       "provinceName": "İSTANBUL AVRUPA",
       "districtCode": "934004",
       "districtName": "MERKEZ",
-      "gasoline": 80.41,
-      "diesel": 100.43,
+      "gasoline": 72.64,
+      "diesel": 91.34,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 80.41
+          "amount": 72.64
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.59
+          "amount": 77.54
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 100.43
+          "amount": 91.34
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 100.43
+          "amount": 91.34
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.48
+          "amount": 61.36
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.88
+          "amount": 47.17
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.71
+          "amount": 43.89
         }
       }
     },
@@ -1861,43 +1861,43 @@
       "provinceName": "İZMİR",
       "districtCode": "035001",
       "districtName": "MERKEZ",
-      "gasoline": 81.7,
-      "diesel": 101.81,
+      "gasoline": 73.93,
+      "diesel": 92.72,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 81.7
+          "amount": 73.93
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.58
+          "amount": 77.53
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 101.81
+          "amount": 92.72
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 101.81
+          "amount": 92.72
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.48
+          "amount": 61.36
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.82
+          "amount": 47.11
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.73
+          "amount": 43.91
         }
       }
     },
@@ -1906,43 +1906,43 @@
       "provinceName": "KAHRAMANMARAŞ",
       "districtCode": "046001",
       "districtName": "MERKEZ",
-      "gasoline": 82.37,
-      "diesel": 102.49,
+      "gasoline": 74.6,
+      "diesel": 93.4,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.37
+          "amount": 74.6
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.67
+          "amount": 77.62
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.49
+          "amount": 93.4
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.49
+          "amount": 93.4
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.56
+          "amount": 61.44
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.92
+          "amount": 47.21
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.71
+          "amount": 43.89
         }
       }
     },
@@ -1951,43 +1951,43 @@
       "provinceName": "KARABÜK",
       "districtCode": "078001",
       "districtName": "MERKEZ",
-      "gasoline": 81.75,
-      "diesel": 101.64,
+      "gasoline": 73.98,
+      "diesel": 92.55,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 81.75
+          "amount": 73.98
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.61
+          "amount": 77.56
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 101.64
+          "amount": 92.55
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 101.64
+          "amount": 92.55
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.5
+          "amount": 61.38
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.87
+          "amount": 47.16
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.68
+          "amount": 43.86
         }
       }
     },
@@ -1996,43 +1996,43 @@
       "provinceName": "KARAMAN",
       "districtCode": "070001",
       "districtName": "MERKEZ",
-      "gasoline": 82.3,
-      "diesel": 102.4,
+      "gasoline": 74.53,
+      "diesel": 93.31,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.3
+          "amount": 74.53
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.65
+          "amount": 77.6
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.4
+          "amount": 93.31
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.4
+          "amount": 93.31
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.55
+          "amount": 61.43
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.97
+          "amount": 47.26
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.7
+          "amount": 43.88
         }
       }
     },
@@ -2041,43 +2041,43 @@
       "provinceName": "KARS",
       "districtCode": "036001",
       "districtName": "MERKEZ",
-      "gasoline": 82.48,
-      "diesel": 102.59,
+      "gasoline": 74.71,
+      "diesel": 93.5,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.48
+          "amount": 74.71
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.74
+          "amount": 77.69
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.59
+          "amount": 93.5
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.59
+          "amount": 93.5
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.6
+          "amount": 61.48
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.92
+          "amount": 47.21
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.76
+          "amount": 43.94
         }
       }
     },
@@ -2086,43 +2086,43 @@
       "provinceName": "KASTAMONU",
       "districtCode": "037001",
       "districtName": "MERKEZ",
-      "gasoline": 82.12,
-      "diesel": 102.18,
+      "gasoline": 74.35,
+      "diesel": 93.09,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.12
+          "amount": 74.35
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.63
+          "amount": 77.58
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.18
+          "amount": 93.09
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.18
+          "amount": 93.09
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.51
+          "amount": 61.39
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.89
+          "amount": 47.18
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.69
+          "amount": 43.87
         }
       }
     },
@@ -2131,43 +2131,43 @@
       "provinceName": "KAYSERİ",
       "districtCode": "038001",
       "districtName": "MERKEZ",
-      "gasoline": 82.42,
-      "diesel": 102.51,
+      "gasoline": 74.65,
+      "diesel": 93.42,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.42
+          "amount": 74.65
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.63
+          "amount": 77.58
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.51
+          "amount": 93.42
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.51
+          "amount": 93.42
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.54
+          "amount": 61.42
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.95
+          "amount": 47.24
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.68
+          "amount": 43.86
         }
       }
     },
@@ -2176,43 +2176,43 @@
       "provinceName": "KIRIKKALE",
       "districtCode": "071001",
       "districtName": "MERKEZ",
-      "gasoline": 81.72,
-      "diesel": 101.8,
+      "gasoline": 73.95,
+      "diesel": 92.71,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 81.72
+          "amount": 73.95
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.6
+          "amount": 77.55
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 101.8
+          "amount": 92.71
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 101.8
+          "amount": 92.71
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.51
+          "amount": 61.39
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.82
+          "amount": 47.11
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.66
+          "amount": 43.84
         }
       }
     },
@@ -2221,43 +2221,43 @@
       "provinceName": "KIRKLARELİ",
       "districtCode": "039001",
       "districtName": "MERKEZ",
-      "gasoline": 81.53,
-      "diesel": 101.63,
+      "gasoline": 73.76,
+      "diesel": 92.54,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 81.53
+          "amount": 73.76
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.61
+          "amount": 77.56
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 101.63
+          "amount": 92.54
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 101.63
+          "amount": 92.54
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.5
+          "amount": 61.38
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.9
+          "amount": 47.19
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.73
+          "amount": 43.91
         }
       }
     },
@@ -2266,43 +2266,43 @@
       "provinceName": "KIRŞEHİR",
       "districtCode": "040001",
       "districtName": "MERKEZ",
-      "gasoline": 81.76,
-      "diesel": 101.86,
+      "gasoline": 73.99,
+      "diesel": 92.77,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 81.76
+          "amount": 73.99
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.61
+          "amount": 77.56
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 101.86
+          "amount": 92.77
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 101.86
+          "amount": 92.77
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.52
+          "amount": 61.4
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.84
+          "amount": 47.13
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.67
+          "amount": 43.85
         }
       }
     },
@@ -2311,43 +2311,43 @@
       "provinceName": "KİLİS",
       "districtCode": "079001",
       "districtName": "MERKEZ",
-      "gasoline": 82.12,
-      "diesel": 102.23,
+      "gasoline": 74.35,
+      "diesel": 93.14,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.12
+          "amount": 74.35
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.68
+          "amount": 77.63
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.23
+          "amount": 93.14
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.23
+          "amount": 93.14
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.58
+          "amount": 61.46
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.92
+          "amount": 47.21
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.72
+          "amount": 43.9
         }
       }
     },
@@ -2356,43 +2356,43 @@
       "provinceName": "KOCAELİ",
       "districtCode": "041001",
       "districtName": "MERKEZ",
-      "gasoline": 80.86,
-      "diesel": 100.75,
+      "gasoline": 73.09,
+      "diesel": 91.66,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 80.86
+          "amount": 73.09
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.58
+          "amount": 77.53
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 100.75
+          "amount": 91.66
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 100.75
+          "amount": 91.66
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.47
+          "amount": 61.35
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.82
+          "amount": 47.11
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.7
+          "amount": 43.88
         }
       }
     },
@@ -2401,43 +2401,43 @@
       "provinceName": "KONYA",
       "districtCode": "042001",
       "districtName": "MERKEZ",
-      "gasoline": 82.43,
-      "diesel": 102.66,
+      "gasoline": 74.66,
+      "diesel": 93.57,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.43
+          "amount": 74.66
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.64
+          "amount": 77.59
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.66
+          "amount": 93.57
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.66
+          "amount": 93.57
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.53
+          "amount": 61.41
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.92
+          "amount": 47.21
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.68
+          "amount": 43.86
         }
       }
     },
@@ -2446,43 +2446,43 @@
       "provinceName": "KÜTAHYA",
       "districtCode": "043001",
       "districtName": "MERKEZ",
-      "gasoline": 82.37,
-      "diesel": 102.26,
+      "gasoline": 74.6,
+      "diesel": 93.17,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.37
+          "amount": 74.6
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.61
+          "amount": 77.56
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.26
+          "amount": 93.17
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.26
+          "amount": 93.17
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.49
+          "amount": 61.37
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.86
+          "amount": 47.15
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.7
+          "amount": 43.88
         }
       }
     },
@@ -2491,43 +2491,43 @@
       "provinceName": "MALATYA",
       "districtCode": "044001",
       "districtName": "MERKEZ",
-      "gasoline": 82.59,
-      "diesel": 102.69,
+      "gasoline": 74.82,
+      "diesel": 93.6,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.59
+          "amount": 74.82
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.67
+          "amount": 77.62
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.69
+          "amount": 93.6
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.69
+          "amount": 93.6
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.57
+          "amount": 61.45
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.96
+          "amount": 47.25
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.72
+          "amount": 43.9
         }
       }
     },
@@ -2536,43 +2536,43 @@
       "provinceName": "MANİSA",
       "districtCode": "045001",
       "districtName": "MERKEZ",
-      "gasoline": 81.78,
-      "diesel": 101.88,
+      "gasoline": 74.01,
+      "diesel": 92.79,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 81.78
+          "amount": 74.01
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.58
+          "amount": 77.53
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 101.88
+          "amount": 92.79
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 101.88
+          "amount": 92.79
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.48
+          "amount": 61.36
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.82
+          "amount": 47.11
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.72
+          "amount": 43.9
         }
       }
     },
@@ -2581,43 +2581,43 @@
       "provinceName": "MARDİN",
       "districtCode": "047002",
       "districtName": "MERKEZ",
-      "gasoline": 82.9,
-      "diesel": 103.09,
+      "gasoline": 75.13,
+      "diesel": 94.0,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.9
+          "amount": 75.13
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.72
+          "amount": 77.67
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 103.09
+          "amount": 94.0
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 103.09
+          "amount": 94.0
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.61
+          "amount": 61.49
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.98
+          "amount": 47.27
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.75
+          "amount": 43.93
         }
       }
     },
@@ -2626,43 +2626,43 @@
       "provinceName": "MERSİN",
       "districtCode": "033001",
       "districtName": "MERKEZ",
-      "gasoline": 82.24,
-      "diesel": 102.32,
+      "gasoline": 74.47,
+      "diesel": 93.23,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.24
+          "amount": 74.47
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.67
+          "amount": 77.62
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.32
+          "amount": 93.23
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.32
+          "amount": 93.23
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.55
+          "amount": 61.43
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.94
+          "amount": 47.23
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.71
+          "amount": 43.89
         }
       }
     },
@@ -2671,43 +2671,43 @@
       "provinceName": "MUĞLA",
       "districtCode": "048001",
       "districtName": "MERKEZ",
-      "gasoline": 82.18,
-      "diesel": 102.31,
+      "gasoline": 74.41,
+      "diesel": 93.22,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.18
+          "amount": 74.41
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.61
+          "amount": 77.56
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.31
+          "amount": 93.22
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.31
+          "amount": 93.22
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.5
+          "amount": 61.38
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.86
+          "amount": 47.15
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.73
+          "amount": 43.91
         }
       }
     },
@@ -2716,43 +2716,43 @@
       "provinceName": "MUŞ",
       "districtCode": "049001",
       "districtName": "MERKEZ",
-      "gasoline": 83.03,
-      "diesel": 103.21,
+      "gasoline": 75.26,
+      "diesel": 94.12,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 83.03
+          "amount": 75.26
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.72
+          "amount": 77.67
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 103.21
+          "amount": 94.12
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 103.21
+          "amount": 94.12
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.6
+          "amount": 61.48
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 57.02
+          "amount": 47.31
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.76
+          "amount": 43.94
         }
       }
     },
@@ -2761,43 +2761,43 @@
       "provinceName": "NEVŞEHİR",
       "districtCode": "050001",
       "districtName": "MERKEZ",
-      "gasoline": 82.32,
-      "diesel": 102.42,
+      "gasoline": 74.55,
+      "diesel": 93.33,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.32
+          "amount": 74.55
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.62
+          "amount": 77.57
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.42
+          "amount": 93.33
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.42
+          "amount": 93.33
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.54
+          "amount": 61.42
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.94
+          "amount": 47.23
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.68
+          "amount": 43.86
         }
       }
     },
@@ -2806,43 +2806,43 @@
       "provinceName": "NİĞDE",
       "districtCode": "051001",
       "districtName": "MERKEZ",
-      "gasoline": 82.24,
-      "diesel": 102.33,
+      "gasoline": 74.47,
+      "diesel": 93.24,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.24
+          "amount": 74.47
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.64
+          "amount": 77.59
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.33
+          "amount": 93.24
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.33
+          "amount": 93.24
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.54
+          "amount": 61.42
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.92
+          "amount": 47.21
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.69
+          "amount": 43.87
         }
       }
     },
@@ -2851,43 +2851,43 @@
       "provinceName": "ORDU",
       "districtCode": "052001",
       "districtName": "MERKEZ",
-      "gasoline": 82.03,
-      "diesel": 102.08,
+      "gasoline": 74.26,
+      "diesel": 92.99,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.03
+          "amount": 74.26
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.71
+          "amount": 77.66
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.08
+          "amount": 92.99
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.08
+          "amount": 92.99
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.55
+          "amount": 61.43
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.87
+          "amount": 47.16
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.71
+          "amount": 43.89
         }
       }
     },
@@ -2896,43 +2896,43 @@
       "provinceName": "OSMANİYE",
       "districtCode": "080001",
       "districtName": "MERKEZ",
-      "gasoline": 82.13,
-      "diesel": 102.24,
+      "gasoline": 74.36,
+      "diesel": 93.15,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.13
+          "amount": 74.36
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.67
+          "amount": 77.62
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.24
+          "amount": 93.15
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.24
+          "amount": 93.15
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.56
+          "amount": 61.44
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.91
+          "amount": 47.2
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.72
+          "amount": 43.9
         }
       }
     },
@@ -2941,43 +2941,43 @@
       "provinceName": "RİZE",
       "districtCode": "053001",
       "districtName": "MERKEZ",
-      "gasoline": 82.17,
-      "diesel": 102.27,
+      "gasoline": 74.4,
+      "diesel": 93.18,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.17
+          "amount": 74.4
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.7
+          "amount": 77.65
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.27
+          "amount": 93.18
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.27
+          "amount": 93.18
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.58
+          "amount": 61.46
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.86
+          "amount": 47.15
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.74
+          "amount": 43.92
         }
       }
     },
@@ -2986,43 +2986,43 @@
       "provinceName": "SAKARYA",
       "districtCode": "054001",
       "districtName": "MERKEZ",
-      "gasoline": 81.18,
-      "diesel": 101.05,
+      "gasoline": 73.41,
+      "diesel": 91.96,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 81.18
+          "amount": 73.41
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.58
+          "amount": 77.53
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 101.05
+          "amount": 91.96
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 101.05
+          "amount": 91.96
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.48
+          "amount": 61.36
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.83
+          "amount": 47.12
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.7
+          "amount": 43.88
         }
       }
     },
@@ -3031,43 +3031,43 @@
       "provinceName": "SAMSUN",
       "districtCode": "055001",
       "districtName": "MERKEZ",
-      "gasoline": 82.0,
-      "diesel": 102.07,
+      "gasoline": 74.23,
+      "diesel": 92.98,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.0
+          "amount": 74.23
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.64
+          "amount": 77.59
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.07
+          "amount": 92.98
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.07
+          "amount": 92.98
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.54
+          "amount": 61.42
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.85
+          "amount": 47.14
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.69
+          "amount": 43.87
         }
       }
     },
@@ -3076,43 +3076,43 @@
       "provinceName": "SİİRT",
       "districtCode": "056003",
       "districtName": "MERKEZ",
-      "gasoline": 82.93,
-      "diesel": 103.12,
+      "gasoline": 75.16,
+      "diesel": 94.03,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.93
+          "amount": 75.16
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.73
+          "amount": 77.68
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 103.12
+          "amount": 94.03
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 103.12
+          "amount": 94.03
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.62
+          "amount": 61.5
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.96
+          "amount": 47.25
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.76
+          "amount": 43.94
         }
       }
     },
@@ -3121,43 +3121,43 @@
       "provinceName": "SİNOP",
       "districtCode": "057001",
       "districtName": "MERKEZ",
-      "gasoline": 82.06,
-      "diesel": 102.13,
+      "gasoline": 74.29,
+      "diesel": 93.04,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.06
+          "amount": 74.29
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.65
+          "amount": 77.6
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.13
+          "amount": 93.04
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.13
+          "amount": 93.04
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.52
+          "amount": 61.4
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.87
+          "amount": 47.16
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.7
+          "amount": 43.88
         }
       }
     },
@@ -3166,43 +3166,43 @@
       "provinceName": "SİVAS",
       "districtCode": "058001",
       "districtName": "MERKEZ",
-      "gasoline": 82.42,
-      "diesel": 102.49,
+      "gasoline": 74.65,
+      "diesel": 93.4,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.42
+          "amount": 74.65
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.65
+          "amount": 77.6
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.49
+          "amount": 93.4
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.49
+          "amount": 93.4
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.55
+          "amount": 61.43
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.9
+          "amount": 47.19
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.7
+          "amount": 43.88
         }
       }
     },
@@ -3211,43 +3211,43 @@
       "provinceName": "ŞANLIURFA",
       "districtCode": "063001",
       "districtName": "MERKEZ",
-      "gasoline": 82.57,
-      "diesel": 102.67,
+      "gasoline": 74.8,
+      "diesel": 93.58,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.57
+          "amount": 74.8
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.69
+          "amount": 77.64
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.67
+          "amount": 93.58
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.67
+          "amount": 93.58
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.59
+          "amount": 61.47
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.95
+          "amount": 47.24
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.73
+          "amount": 43.91
         }
       }
     },
@@ -3256,43 +3256,43 @@
       "provinceName": "ŞIRNAK",
       "districtCode": "073002",
       "districtName": "MERKEZ",
-      "gasoline": 83.01,
-      "diesel": 103.21,
+      "gasoline": 75.24,
+      "diesel": 94.12,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 83.01
+          "amount": 75.24
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.74
+          "amount": 77.69
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 103.21
+          "amount": 94.12
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 103.21
+          "amount": 94.12
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.62
+          "amount": 61.5
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.96
+          "amount": 47.25
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.76
+          "amount": 43.94
         }
       }
     },
@@ -3301,43 +3301,43 @@
       "provinceName": "TEKİRDAĞ",
       "districtCode": "059001",
       "districtName": "MERKEZ",
-      "gasoline": 81.13,
-      "diesel": 101.23,
+      "gasoline": 73.36,
+      "diesel": 92.14,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 81.13
+          "amount": 73.36
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.6
+          "amount": 77.55
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 101.23
+          "amount": 92.14
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 101.23
+          "amount": 92.14
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.49
+          "amount": 61.37
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.88
+          "amount": 47.17
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.73
+          "amount": 43.91
         }
       }
     },
@@ -3346,43 +3346,43 @@
       "provinceName": "TOKAT",
       "districtCode": "060001",
       "districtName": "MERKEZ",
-      "gasoline": 82.06,
-      "diesel": 102.13,
+      "gasoline": 74.29,
+      "diesel": 93.04,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.06
+          "amount": 74.29
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.64
+          "amount": 77.59
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.13
+          "amount": 93.04
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.13
+          "amount": 93.04
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.54
+          "amount": 61.42
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.88
+          "amount": 47.17
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.69
+          "amount": 43.87
         }
       }
     },
@@ -3391,43 +3391,43 @@
       "provinceName": "TRABZON",
       "districtCode": "061001",
       "districtName": "MERKEZ",
-      "gasoline": 82.16,
-      "diesel": 102.26,
+      "gasoline": 74.39,
+      "diesel": 93.17,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.16
+          "amount": 74.39
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.68
+          "amount": 77.63
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.26
+          "amount": 93.17
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.26
+          "amount": 93.17
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.57
+          "amount": 61.45
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.85
+          "amount": 47.14
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.73
+          "amount": 43.91
         }
       }
     },
@@ -3436,43 +3436,43 @@
       "provinceName": "TUNCELİ",
       "districtCode": "062001",
       "districtName": "MERKEZ",
-      "gasoline": 83.01,
-      "diesel": 103.17,
+      "gasoline": 75.24,
+      "diesel": 94.08,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 83.01
+          "amount": 75.24
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.71
+          "amount": 77.66
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 103.17
+          "amount": 94.08
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 103.17
+          "amount": 94.08
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.58
+          "amount": 61.46
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.95
+          "amount": 47.24
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.73
+          "amount": 43.91
         }
       }
     },
@@ -3481,43 +3481,43 @@
       "provinceName": "UŞAK",
       "districtCode": "064001",
       "districtName": "MERKEZ",
-      "gasoline": 82.18,
-      "diesel": 102.29,
+      "gasoline": 74.41,
+      "diesel": 93.2,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.18
+          "amount": 74.41
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.61
+          "amount": 77.56
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.29
+          "amount": 93.2
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.29
+          "amount": 93.2
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.5
+          "amount": 61.38
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.85
+          "amount": 47.14
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.7
+          "amount": 43.88
         }
       }
     },
@@ -3526,43 +3526,43 @@
       "provinceName": "VAN",
       "districtCode": "065001",
       "districtName": "MERKEZ",
-      "gasoline": 83.0,
-      "diesel": 103.13,
+      "gasoline": 75.23,
+      "diesel": 94.04,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 83.0
+          "amount": 75.23
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.75
+          "amount": 77.7
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 103.13
+          "amount": 94.04
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 103.13
+          "amount": 94.04
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.62
+          "amount": 61.5
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.99
+          "amount": 47.28
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.77
+          "amount": 43.95
         }
       }
     },
@@ -3571,43 +3571,43 @@
       "provinceName": "YALOVA",
       "districtCode": "077001",
       "districtName": "MERKEZ",
-      "gasoline": 81.14,
-      "diesel": 101.03,
+      "gasoline": 73.37,
+      "diesel": 91.94,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 81.14
+          "amount": 73.37
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.6
+          "amount": 77.55
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 101.03
+          "amount": 91.94
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 101.03
+          "amount": 91.94
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.48
+          "amount": 61.36
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.83
+          "amount": 47.12
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.71
+          "amount": 43.89
         }
       }
     },
@@ -3616,43 +3616,43 @@
       "provinceName": "YOZGAT",
       "districtCode": "066001",
       "districtName": "MERKEZ",
-      "gasoline": 82.1,
-      "diesel": 102.19,
+      "gasoline": 74.33,
+      "diesel": 93.1,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 82.1
+          "amount": 74.33
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.62
+          "amount": 77.57
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 102.19
+          "amount": 93.1
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 102.19
+          "amount": 93.1
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.53
+          "amount": 61.41
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.85
+          "amount": 47.14
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.68
+          "amount": 43.86
         }
       }
     },
@@ -3661,43 +3661,43 @@
       "provinceName": "ZONGULDAK",
       "districtCode": "067001",
       "districtName": "MERKEZ",
-      "gasoline": 81.69,
-      "diesel": 101.58,
+      "gasoline": 73.92,
+      "diesel": 92.49,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 81.69
+          "amount": 73.92
         },
         "A110": {
           "name": "Gazyağı",
           "shortName": "GY",
-          "amount": 101.61
+          "amount": 77.56
         },
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 101.58
+          "amount": 92.49
         },
         "A128": {
           "name": "Motorin EcoForce",
           "shortName": "MT_ECO",
-          "amount": 101.58
+          "amount": 92.49
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 73.49
+          "amount": 61.37
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 56.86
+          "amount": 47.15
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 50.7
+          "amount": 43.88
         }
       }
     }
