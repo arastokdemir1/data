@@ -1,6 +1,6 @@
 {
   "version": "pricing-manifest-v1",
-  "generatedAt": "2026-12-06T13:27:43.820897Z",
+  "generatedAt": "2026-12-06T21:29:41.473294Z",
   "repository": "arastokdemir1/data",
   "baseRawUrl": "https://raw.githubusercontent.com/arastokdemir1/data/main/",
   "refreshCadence": "github_actions_schedule_best_effort",
@@ -14,9 +14,9 @@
       "sourceType": "provider_api",
       "refreshPolicy": "github_actions_schedule_best_effort",
       "version": null,
-      "lastUpdated": "2026-12-06T13:27:00Z",
+      "lastUpdated": "2026-12-06T21:29:00Z",
       "bytes": 97,
-      "sha256": "b01e273c5c6401399fbaaba8e55c5aef6e39ce271e2424de1e15c9152b51d4cc"
+      "sha256": "2d731021ed29ebddc8f752841de42314eb27602d7b023e9e5f08847fdbaf7c68"
     },
     {
       "id": "fuel_prices_tr_v1",
@@ -27,9 +27,9 @@
       "sourceType": "provider_api",
       "refreshPolicy": "github_actions_schedule_best_effort",
       "version": "fuel-v2-2026-12-06",
-      "lastUpdated": "2026-12-06T13:27:00Z",
+      "lastUpdated": "2026-12-06T21:29:00Z",
       "bytes": 17220,
-      "sha256": "9ce7d63122ba925b18cf37b45add78d2baee31be71f03befb446a3447ba8dd43"
+      "sha256": "c326f9aa008f054c48be256c1d862df0833139825f72eeed7df41bbcd949af4e"
     },
     {
       "id": "toll_matrix_tr_v1",
@@ -74,6 +74,6 @@
   "signature": {
     "algorithm": "ed25519",
     "keyId": "pricing-manifest-v1",
-    "value": "mSuIgWq0coZyhHV+8E5ouMY/6BbYs2DxujmhtckTXSL0mRfIALQ4vNuizwBe6WG4Qk3Dq08pPHT6ORjwmUHgBg=="
+    "value": "10gSERYqBMdqldXFZqV0t/gIVrD/h/lnpqVUcvwHuXsVg6gUb8chJIg6SsEG0unTiimf2TT9alq3z2hcHEJ6Cw=="
   }
 }
