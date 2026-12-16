@@ -1,6 +1,6 @@
 {
-  "version": "fuel-v2-2026-12-15",
-  "lastUpdated": "2026-12-15T21:00:00Z",
+  "version": "fuel-v2-2026-12-16",
+  "lastUpdated": "2026-12-16T21:00:00Z",
   "currency": "TRY",
   "source": "OPET public fuel price API",
   "sourceUrl": "https://www.opet.com.tr/akaryakit-fiyatlari",
@@ -34,25 +34,20 @@
           "shortName": "MT_ULT",
           "amount": 87.85
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.85
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.05
+          "amount": 55.52
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.41
+          "amount": 44.78
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.93
+          "amount": 39.56
         }
       }
     },
@@ -79,25 +74,20 @@
           "shortName": "MT_ULT",
           "amount": 88.22
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 88.22
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.08
+          "amount": 55.55
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.44
+          "amount": 44.81
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.95
+          "amount": 39.58
         }
       }
     },
@@ -124,25 +114,20 @@
           "shortName": "MT_ULT",
           "amount": 88.27
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 88.27
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.01
+          "amount": 55.48
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.36
+          "amount": 44.73
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.92
+          "amount": 39.55
         }
       }
     },
@@ -169,25 +154,20 @@
           "shortName": "MT_ULT",
           "amount": 88.59
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 88.59
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.11
+          "amount": 55.58
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.42
+          "amount": 44.79
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.98
+          "amount": 39.61
         }
       }
     },
@@ -214,25 +194,20 @@
           "shortName": "MT_ULT",
           "amount": 87.92
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.92
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.03
+          "amount": 55.5
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.39
+          "amount": 44.76
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.9
+          "amount": 39.53
         }
       }
     },
@@ -259,25 +234,20 @@
           "shortName": "MT_ULT",
           "amount": 87.6
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.6
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.02
+          "amount": 55.49
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.36
+          "amount": 44.73
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.9
+          "amount": 39.53
         }
       }
     },
@@ -304,25 +274,20 @@
           "shortName": "MT_ULT",
           "amount": 87.02
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.02
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.01
+          "amount": 55.48
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.32
+          "amount": 44.69
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.89
+          "amount": 39.52
         }
       }
     },
@@ -349,25 +314,20 @@
           "shortName": "MT_ULT",
           "amount": 88.33
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 88.33
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.02
+          "amount": 55.49
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.34
+          "amount": 44.71
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.93
+          "amount": 39.56
         }
       }
     },
@@ -394,25 +354,20 @@
           "shortName": "MT_ULT",
           "amount": 88.12
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 88.12
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.1
+          "amount": 55.57
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.39
+          "amount": 44.76
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.98
+          "amount": 39.61
         }
       }
     },
@@ -439,25 +394,20 @@
           "shortName": "MT_ULT",
           "amount": 87.93
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.93
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.08
+          "amount": 55.55
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.37
+          "amount": 44.74
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.96
+          "amount": 39.59
         }
       }
     },
@@ -484,25 +434,20 @@
           "shortName": "MT_ULT",
           "amount": 87.56
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.56
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 57.99
+          "amount": 55.46
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.33
+          "amount": 44.7
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.95
+          "amount": 39.58
         }
       }
     },
@@ -529,25 +474,20 @@
           "shortName": "MT_ULT",
           "amount": 87.65
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.65
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 57.99
+          "amount": 55.46
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.33
+          "amount": 44.7
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.94
+          "amount": 39.57
         }
       }
     },
@@ -574,25 +514,20 @@
           "shortName": "MT_ULT",
           "amount": 87.15
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.15
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.01
+          "amount": 55.48
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.36
+          "amount": 44.73
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.91
+          "amount": 39.54
         }
       }
     },
@@ -619,25 +554,20 @@
           "shortName": "MT_ULT",
           "amount": 88.6
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 88.6
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.11
+          "amount": 55.58
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.43
+          "amount": 44.8
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.97
+          "amount": 39.6
         }
       }
     },
@@ -664,25 +594,20 @@
           "shortName": "MT_ULT",
           "amount": 87.81
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.81
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.08
+          "amount": 55.55
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.37
+          "amount": 44.74
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.95
+          "amount": 39.58
         }
       }
     },
@@ -709,25 +634,20 @@
           "shortName": "MT_ULT",
           "amount": 86.77
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 86.77
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 57.99
+          "amount": 55.46
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.33
+          "amount": 44.7
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.92
+          "amount": 39.55
         }
       }
     },
@@ -754,25 +674,20 @@
           "shortName": "MT_ULT",
           "amount": 88.69
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 88.69
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.1
+          "amount": 55.57
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.44
+          "amount": 44.81
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.96
+          "amount": 39.59
         }
       }
     },
@@ -799,25 +714,20 @@
           "shortName": "MT_ULT",
           "amount": 88.75
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 88.75
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.11
+          "amount": 55.58
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.45
+          "amount": 44.82
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.98
+          "amount": 39.61
         }
       }
     },
@@ -844,25 +754,20 @@
           "shortName": "MT_ULT",
           "amount": 86.89
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 86.89
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 57.99
+          "amount": 55.46
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.34
+          "amount": 44.71
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.9
+          "amount": 39.53
         }
       }
     },
@@ -889,25 +794,20 @@
           "shortName": "MT_ULT",
           "amount": 88.17
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 88.17
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.01
+          "amount": 55.48
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.35
+          "amount": 44.72
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.93
+          "amount": 39.56
         }
       }
     },
@@ -934,25 +834,20 @@
           "shortName": "MT_ULT",
           "amount": 86.91
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 86.91
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 57.98
+          "amount": 55.45
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.33
+          "amount": 44.7
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.93
+          "amount": 39.56
         }
       }
     },
@@ -979,25 +874,20 @@
           "shortName": "MT_ULT",
           "amount": 87.69
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.69
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 57.99
+          "amount": 55.46
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.35
+          "amount": 44.72
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.95
+          "amount": 39.58
         }
       }
     },
@@ -1024,25 +914,20 @@
           "shortName": "MT_ULT",
           "amount": 87.43
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.43
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.0
+          "amount": 55.47
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.33
+          "amount": 44.7
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.89
+          "amount": 39.52
         }
       }
     },
@@ -1069,25 +954,20 @@
           "shortName": "MT_ULT",
           "amount": 87.6
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.6
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.02
+          "amount": 55.49
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.34
+          "amount": 44.71
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.9
+          "amount": 39.53
         }
       }
     },
@@ -1114,25 +994,20 @@
           "shortName": "MT_ULT",
           "amount": 87.84
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.84
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.0
+          "amount": 55.47
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.34
+          "amount": 44.71
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.93
+          "amount": 39.56
         }
       }
     },
@@ -1159,25 +1034,20 @@
           "shortName": "MT_ULT",
           "amount": 88.6
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 88.6
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.09
+          "amount": 55.56
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.42
+          "amount": 44.79
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.96
+          "amount": 39.59
         }
       }
     },
@@ -1204,25 +1074,20 @@
           "shortName": "MT_ULT",
           "amount": 86.74
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 86.74
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 57.99
+          "amount": 55.46
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.33
+          "amount": 44.7
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.92
+          "amount": 39.55
         }
       }
     },
@@ -1249,25 +1114,20 @@
           "shortName": "MT_ULT",
           "amount": 87.17
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.17
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.0
+          "amount": 55.47
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.39
+          "amount": 44.76
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.96
+          "amount": 39.59
         }
       }
     },
@@ -1294,25 +1154,20 @@
           "shortName": "MT_ULT",
           "amount": 88.73
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 88.73
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.09
+          "amount": 55.56
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.47
+          "amount": 44.84
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.95
+          "amount": 39.58
         }
       }
     },
@@ -1339,25 +1194,20 @@
           "shortName": "MT_ULT",
           "amount": 88.05
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 88.05
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.08
+          "amount": 55.55
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.38
+          "amount": 44.75
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.95
+          "amount": 39.58
         }
       }
     },
@@ -1384,25 +1234,20 @@
           "shortName": "MT_ULT",
           "amount": 88.11
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 88.11
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.09
+          "amount": 55.56
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.39
+          "amount": 44.76
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.96
+          "amount": 39.59
         }
       }
     },
@@ -1429,25 +1274,20 @@
           "shortName": "MT_ULT",
           "amount": 87.1
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.1
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 57.99
+          "amount": 55.46
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.35
+          "amount": 44.72
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.91
+          "amount": 39.54
         }
       }
     },
@@ -1474,25 +1314,20 @@
           "shortName": "MT_ULT",
           "amount": 87.98
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.98
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.08
+          "amount": 55.55
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.42
+          "amount": 44.79
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.94
+          "amount": 39.57
         }
       }
     },
@@ -1519,25 +1354,20 @@
           "shortName": "MT_ULT",
           "amount": 87.87
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.87
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.05
+          "amount": 55.52
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.36
+          "amount": 44.73
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.93
+          "amount": 39.56
         }
       }
     },
@@ -1564,25 +1394,20 @@
           "shortName": "MT_ULT",
           "amount": 87.81
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.81
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.07
+          "amount": 55.54
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.36
+          "amount": 44.73
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.94
+          "amount": 39.57
         }
       }
     },
@@ -1609,25 +1434,20 @@
           "shortName": "MT_ULT",
           "amount": 88.75
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 88.75
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.29
+          "amount": 55.76
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.66
+          "amount": 45.03
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 42.16
+          "amount": 39.79
         }
       }
     },
@@ -1654,25 +1474,20 @@
           "shortName": "MT_ULT",
           "amount": 87.77
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.77
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.07
+          "amount": 55.54
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.4
+          "amount": 44.77
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.94
+          "amount": 39.57
         }
       }
     },
@@ -1699,25 +1514,20 @@
           "shortName": "MT_ULT",
           "amount": 88.58
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 88.58
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.11
+          "amount": 55.58
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.44
+          "amount": 44.81
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.99
+          "amount": 39.62
         }
       }
     },
@@ -1744,25 +1554,20 @@
           "shortName": "MT_ULT",
           "amount": 88.23
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 88.23
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.02
+          "amount": 55.49
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.36
+          "amount": 44.73
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.92
+          "amount": 39.55
         }
       }
     },
@@ -1789,25 +1594,20 @@
           "shortName": "MT_ULT",
           "amount": 85.83
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 85.83
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 57.98
+          "amount": 55.45
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.41
+          "amount": 44.78
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.93
+          "amount": 39.56
         }
       }
     },
@@ -1834,25 +1634,20 @@
           "shortName": "MT_ULT",
           "amount": 85.95
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 85.95
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 57.98
+          "amount": 55.45
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.37
+          "amount": 44.74
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.93
+          "amount": 39.56
         }
       }
     },
@@ -1879,25 +1674,20 @@
           "shortName": "MT_ULT",
           "amount": 87.33
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.33
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 57.98
+          "amount": 55.45
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.31
+          "amount": 44.68
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.95
+          "amount": 39.58
         }
       }
     },
@@ -1924,25 +1714,20 @@
           "shortName": "MT_ULT",
           "amount": 88.01
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 88.01
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.06
+          "amount": 55.53
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.41
+          "amount": 44.78
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.93
+          "amount": 39.56
         }
       }
     },
@@ -1969,25 +1754,20 @@
           "shortName": "MT_ULT",
           "amount": 87.16
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.16
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.0
+          "amount": 55.47
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.36
+          "amount": 44.73
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.9
+          "amount": 39.53
         }
       }
     },
@@ -2014,25 +1794,20 @@
           "shortName": "MT_ULT",
           "amount": 87.92
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.92
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.05
+          "amount": 55.52
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.46
+          "amount": 44.83
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.92
+          "amount": 39.55
         }
       }
     },
@@ -2059,25 +1834,20 @@
           "shortName": "MT_ULT",
           "amount": 88.11
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 88.11
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.1
+          "amount": 55.57
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.41
+          "amount": 44.78
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.98
+          "amount": 39.61
         }
       }
     },
@@ -2104,25 +1874,20 @@
           "shortName": "MT_ULT",
           "amount": 87.7
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.7
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.01
+          "amount": 55.48
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.38
+          "amount": 44.75
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.91
+          "amount": 39.54
         }
       }
     },
@@ -2149,25 +1914,20 @@
           "shortName": "MT_ULT",
           "amount": 88.03
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 88.03
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.04
+          "amount": 55.51
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.44
+          "amount": 44.81
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.9
+          "amount": 39.53
         }
       }
     },
@@ -2194,25 +1954,20 @@
           "shortName": "MT_ULT",
           "amount": 87.32
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.32
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.01
+          "amount": 55.48
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.31
+          "amount": 44.68
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.88
+          "amount": 39.51
         }
       }
     },
@@ -2239,25 +1994,20 @@
           "shortName": "MT_ULT",
           "amount": 87.15
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.15
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.0
+          "amount": 55.47
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.39
+          "amount": 44.76
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.95
+          "amount": 39.58
         }
       }
     },
@@ -2284,25 +2034,20 @@
           "shortName": "MT_ULT",
           "amount": 87.38
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.38
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.02
+          "amount": 55.49
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.33
+          "amount": 44.7
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.89
+          "amount": 39.52
         }
       }
     },
@@ -2329,25 +2074,20 @@
           "shortName": "MT_ULT",
           "amount": 87.75
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.75
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.08
+          "amount": 55.55
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.41
+          "amount": 44.78
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.94
+          "amount": 39.57
         }
       }
     },
@@ -2374,25 +2114,20 @@
           "shortName": "MT_ULT",
           "amount": 86.27
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 86.27
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 57.97
+          "amount": 55.44
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.31
+          "amount": 44.68
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.92
+          "amount": 39.55
         }
       }
     },
@@ -2419,25 +2154,20 @@
           "shortName": "MT_ULT",
           "amount": 88.18
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 88.18
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.03
+          "amount": 55.5
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.41
+          "amount": 44.78
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.9
+          "amount": 39.53
         }
       }
     },
@@ -2464,25 +2194,20 @@
           "shortName": "MT_ULT",
           "amount": 87.78
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.78
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 57.99
+          "amount": 55.46
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.35
+          "amount": 44.72
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.92
+          "amount": 39.55
         }
       }
     },
@@ -2509,25 +2234,20 @@
           "shortName": "MT_ULT",
           "amount": 88.21
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 88.21
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.07
+          "amount": 55.54
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.45
+          "amount": 44.82
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.94
+          "amount": 39.57
         }
       }
     },
@@ -2554,25 +2274,20 @@
           "shortName": "MT_ULT",
           "amount": 87.4
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.4
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 57.98
+          "amount": 55.45
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.31
+          "amount": 44.68
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.94
+          "amount": 39.57
         }
       }
     },
@@ -2599,25 +2314,20 @@
           "shortName": "MT_ULT",
           "amount": 88.61
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 88.61
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.11
+          "amount": 55.58
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.47
+          "amount": 44.84
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.97
+          "amount": 39.6
         }
       }
     },
@@ -2644,25 +2354,20 @@
           "shortName": "MT_ULT",
           "amount": 87.84
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.84
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.05
+          "amount": 55.52
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.43
+          "amount": 44.8
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.93
+          "amount": 39.56
         }
       }
     },
@@ -2689,25 +2394,20 @@
           "shortName": "MT_ULT",
           "amount": 87.83
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.83
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.0
+          "amount": 55.47
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.35
+          "amount": 44.72
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.95
+          "amount": 39.58
         }
       }
     },
@@ -2734,25 +2434,20 @@
           "shortName": "MT_ULT",
           "amount": 88.73
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 88.73
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.1
+          "amount": 55.57
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.51
+          "amount": 44.88
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.98
+          "amount": 39.61
         }
       }
     },
@@ -2779,25 +2474,20 @@
           "shortName": "MT_ULT",
           "amount": 87.94
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.94
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.04
+          "amount": 55.51
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.43
+          "amount": 44.8
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.9
+          "amount": 39.53
         }
       }
     },
@@ -2824,25 +2514,20 @@
           "shortName": "MT_ULT",
           "amount": 87.85
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.85
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.04
+          "amount": 55.51
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.41
+          "amount": 44.78
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.91
+          "amount": 39.54
         }
       }
     },
@@ -2869,25 +2554,20 @@
           "shortName": "MT_ULT",
           "amount": 87.6
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.6
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.05
+          "amount": 55.52
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.36
+          "amount": 44.73
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.93
+          "amount": 39.56
         }
       }
     },
@@ -2914,25 +2594,20 @@
           "shortName": "MT_ULT",
           "amount": 87.76
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.76
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.06
+          "amount": 55.53
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.4
+          "amount": 44.77
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.94
+          "amount": 39.57
         }
       }
     },
@@ -2959,25 +2634,20 @@
           "shortName": "MT_ULT",
           "amount": 87.79
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.79
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.08
+          "amount": 55.55
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.35
+          "amount": 44.72
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.96
+          "amount": 39.59
         }
       }
     },
@@ -3004,25 +2674,20 @@
           "shortName": "MT_ULT",
           "amount": 86.57
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 86.57
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 57.98
+          "amount": 55.45
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.32
+          "amount": 44.69
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.92
+          "amount": 39.55
         }
       }
     },
@@ -3049,25 +2714,20 @@
           "shortName": "MT_ULT",
           "amount": 87.59
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.59
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.04
+          "amount": 55.51
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.34
+          "amount": 44.71
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.91
+          "amount": 39.54
         }
       }
     },
@@ -3094,25 +2754,20 @@
           "shortName": "MT_ULT",
           "amount": 88.64
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 88.64
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.12
+          "amount": 55.59
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.45
+          "amount": 44.82
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.98
+          "amount": 39.61
         }
       }
     },
@@ -3139,25 +2794,20 @@
           "shortName": "MT_ULT",
           "amount": 87.65
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.65
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.02
+          "amount": 55.49
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.36
+          "amount": 44.73
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.92
+          "amount": 39.55
         }
       }
     },
@@ -3184,25 +2834,20 @@
           "shortName": "MT_ULT",
           "amount": 88.01
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 88.01
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.05
+          "amount": 55.52
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.39
+          "amount": 44.76
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.92
+          "amount": 39.55
         }
       }
     },
@@ -3229,25 +2874,20 @@
           "shortName": "MT_ULT",
           "amount": 88.19
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 88.19
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.09
+          "amount": 55.56
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.44
+          "amount": 44.81
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.95
+          "amount": 39.58
         }
       }
     },
@@ -3274,25 +2914,20 @@
           "shortName": "MT_ULT",
           "amount": 88.73
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 88.73
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.12
+          "amount": 55.59
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.45
+          "amount": 44.82
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.98
+          "amount": 39.61
         }
       }
     },
@@ -3319,25 +2954,20 @@
           "shortName": "MT_ULT",
           "amount": 86.75
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 86.75
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 57.99
+          "amount": 55.46
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.37
+          "amount": 44.74
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.95
+          "amount": 39.58
         }
       }
     },
@@ -3364,25 +2994,20 @@
           "shortName": "MT_ULT",
           "amount": 87.65
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.65
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.04
+          "amount": 55.51
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.37
+          "amount": 44.74
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.91
+          "amount": 39.54
         }
       }
     },
@@ -3409,25 +3034,20 @@
           "shortName": "MT_ULT",
           "amount": 87.78
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.78
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.07
+          "amount": 55.54
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.34
+          "amount": 44.71
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.95
+          "amount": 39.58
         }
       }
     },
@@ -3454,25 +3074,20 @@
           "shortName": "MT_ULT",
           "amount": 88.69
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 88.69
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.08
+          "amount": 55.55
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.44
+          "amount": 44.81
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.95
+          "amount": 39.58
         }
       }
     },
@@ -3499,25 +3114,20 @@
           "shortName": "MT_ULT",
           "amount": 87.81
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.81
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.0
+          "amount": 55.47
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.34
+          "amount": 44.71
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.92
+          "amount": 39.55
         }
       }
     },
@@ -3544,25 +3154,20 @@
           "shortName": "MT_ULT",
           "amount": 88.65
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 88.65
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.12
+          "amount": 55.59
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.48
+          "amount": 44.85
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.99
+          "amount": 39.62
         }
       }
     },
@@ -3589,25 +3194,20 @@
           "shortName": "MT_ULT",
           "amount": 86.55
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 86.55
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 57.98
+          "amount": 55.45
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.32
+          "amount": 44.69
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.93
+          "amount": 39.56
         }
       }
     },
@@ -3634,25 +3234,20 @@
           "shortName": "MT_ULT",
           "amount": 87.71
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.71
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 58.03
+          "amount": 55.5
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.34
+          "amount": 44.71
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.9
+          "amount": 39.53
         }
       }
     },
@@ -3679,25 +3274,20 @@
           "shortName": "MT_ULT",
           "amount": 87.1
         },
-        "A128": {
-          "name": "Motorin EcoForce",
-          "shortName": "MT_ECO",
-          "amount": 87.1
-        },
         "A201": {
           "name": "Kalorifer Yakıtı",
           "shortName": "Kalori",
-          "amount": 57.99
+          "amount": 55.46
         },
         "A212": {
           "name": "Fuel Oil",
           "shortName": "F. Oil",
-          "amount": 45.35
+          "amount": 44.72
         },
         "A218": {
           "name": "Yüksek Kükürtlü Fuel Oil",
           "shortName": "YKFO",
-          "amount": 41.92
+          "amount": 39.55
         }
       }
     }
