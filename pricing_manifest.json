@@ -1,6 +1,6 @@
 {
   "version": "pricing-manifest-v1",
-  "generatedAt": "2026-12-20T18:51:17.916075Z",
+  "generatedAt": "2026-12-20T22:20:32.321230Z",
   "repository": "arastokdemir1/data",
   "baseRawUrl": "https://raw.githubusercontent.com/arastokdemir1/data/main/",
   "refreshCadence": "github_actions_schedule_best_effort",
@@ -74,6 +74,6 @@
   "signature": {
     "algorithm": "ed25519",
     "keyId": "pricing-manifest-v1",
-    "value": "oy+xxnKhDUdOvqadaDxlcl4t5w30CyYZEedG0p26BmIWu1te3NtZtxBefclYHS2L/NN+0nU7/CCcL16Ln9S5Cg=="
+    "value": "NJjId2EdxW/4OpipwNglHw1MPs6w4yc0ysghHy3r596QYZVdInU1Dp2esGkQ1eWHf68YPETF+nUnEYzhU8O8Dg=="
   }
 }
