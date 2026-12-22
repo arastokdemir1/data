@@ -1,6 +1,6 @@
 {
-  "version": "fuel-v2-2026-12-18",
-  "lastUpdated": "2026-12-18T21:00:00Z",
+  "version": "fuel-v2-2026-12-21",
+  "lastUpdated": "2026-12-21T21:00:00Z",
   "currency": "TRY",
   "source": "OPET public fuel price API",
   "sourceUrl": "https://www.opet.com.tr/akaryakit-fiyatlari",
@@ -16,13 +16,13 @@
       "provinceName": "ADANA",
       "districtCode": "001001",
       "districtName": "MERKEZ",
-      "gasoline": 76.78,
-      "diesel": 87.85,
+      "gasoline": 76.88,
+      "diesel": 91.09,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.78
+          "amount": 76.88
         },
         "A110": {
           "name": "Gazyağı",
@@ -32,7 +32,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.85
+          "amount": 91.09
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -56,13 +56,13 @@
       "provinceName": "ADIYAMAN",
       "districtCode": "002001",
       "districtName": "MERKEZ",
-      "gasoline": 77.12,
-      "diesel": 88.22,
+      "gasoline": 77.22,
+      "diesel": 91.46,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 77.12
+          "amount": 77.22
         },
         "A110": {
           "name": "Gazyağı",
@@ -72,7 +72,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 88.22
+          "amount": 91.46
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -96,13 +96,13 @@
       "provinceName": "AFYONKARAHİSAR",
       "districtCode": "003001",
       "districtName": "MERKEZ",
-      "gasoline": 77.05,
-      "diesel": 88.27,
+      "gasoline": 77.15,
+      "diesel": 91.51,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 77.05
+          "amount": 77.15
         },
         "A110": {
           "name": "Gazyağı",
@@ -112,7 +112,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 88.27
+          "amount": 91.51
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -136,13 +136,13 @@
       "provinceName": "AĞRI",
       "districtCode": "004001",
       "districtName": "MERKEZ",
-      "gasoline": 77.49,
-      "diesel": 88.59,
+      "gasoline": 77.59,
+      "diesel": 91.83,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 77.49
+          "amount": 77.59
         },
         "A110": {
           "name": "Gazyağı",
@@ -152,7 +152,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 88.59
+          "amount": 91.83
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -176,13 +176,13 @@
       "provinceName": "AKSARAY",
       "districtCode": "068001",
       "districtName": "MERKEZ",
-      "gasoline": 76.85,
-      "diesel": 87.92,
+      "gasoline": 76.95,
+      "diesel": 91.16,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.85
+          "amount": 76.95
         },
         "A110": {
           "name": "Gazyağı",
@@ -192,7 +192,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.92
+          "amount": 91.16
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -216,13 +216,13 @@
       "provinceName": "AMASYA",
       "districtCode": "005001",
       "districtName": "MERKEZ",
-      "gasoline": 76.54,
-      "diesel": 87.6,
+      "gasoline": 76.64,
+      "diesel": 90.84,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.54
+          "amount": 76.64
         },
         "A110": {
           "name": "Gazyağı",
@@ -232,7 +232,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.6
+          "amount": 90.84
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -256,13 +256,13 @@
       "provinceName": "ANKARA",
       "districtCode": "006001",
       "districtName": "MERKEZ",
-      "gasoline": 75.94,
-      "diesel": 87.02,
+      "gasoline": 76.04,
+      "diesel": 90.26,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 75.94
+          "amount": 76.04
         },
         "A110": {
           "name": "Gazyağı",
@@ -272,7 +272,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.02
+          "amount": 90.26
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -296,13 +296,13 @@
       "provinceName": "ANTALYA",
       "districtCode": "007001",
       "districtName": "MERKEZ",
-      "gasoline": 77.19,
-      "diesel": 88.33,
+      "gasoline": 77.29,
+      "diesel": 91.57,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 77.19
+          "amount": 77.29
         },
         "A110": {
           "name": "Gazyağı",
@@ -312,7 +312,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 88.33
+          "amount": 91.57
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -336,13 +336,13 @@
       "provinceName": "ARDAHAN",
       "districtCode": "075002",
       "districtName": "MERKEZ",
-      "gasoline": 77.01,
-      "diesel": 88.12,
+      "gasoline": 77.11,
+      "diesel": 91.36,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 77.01
+          "amount": 77.11
         },
         "A110": {
           "name": "Gazyağı",
@@ -352,7 +352,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 88.12
+          "amount": 91.36
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -376,13 +376,13 @@
       "provinceName": "ARTVİN",
       "districtCode": "008001",
       "districtName": "MERKEZ",
-      "gasoline": 76.84,
-      "diesel": 87.93,
+      "gasoline": 76.94,
+      "diesel": 91.17,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.84
+          "amount": 76.94
         },
         "A110": {
           "name": "Gazyağı",
@@ -392,7 +392,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.93
+          "amount": 91.17
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -416,13 +416,13 @@
       "provinceName": "AYDIN",
       "districtCode": "009001",
       "districtName": "MERKEZ",
-      "gasoline": 76.44,
-      "diesel": 87.56,
+      "gasoline": 76.54,
+      "diesel": 90.8,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.44
+          "amount": 76.54
         },
         "A110": {
           "name": "Gazyağı",
@@ -432,7 +432,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.56
+          "amount": 90.8
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -456,13 +456,13 @@
       "provinceName": "BALIKESİR",
       "districtCode": "010001",
       "districtName": "MERKEZ",
-      "gasoline": 76.54,
-      "diesel": 87.65,
+      "gasoline": 76.64,
+      "diesel": 90.89,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.54
+          "amount": 76.64
         },
         "A110": {
           "name": "Gazyağı",
@@ -472,7 +472,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.65
+          "amount": 90.89
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -496,13 +496,13 @@
       "provinceName": "BARTIN",
       "districtCode": "074001",
       "districtName": "MERKEZ",
-      "gasoline": 76.26,
-      "diesel": 87.15,
+      "gasoline": 76.36,
+      "diesel": 90.39,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.26
+          "amount": 76.36
         },
         "A110": {
           "name": "Gazyağı",
@@ -512,7 +512,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.15
+          "amount": 90.39
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -536,13 +536,13 @@
       "provinceName": "BATMAN",
       "districtCode": "072001",
       "districtName": "MERKEZ",
-      "gasoline": 77.42,
-      "diesel": 88.6,
+      "gasoline": 77.52,
+      "diesel": 91.84,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 77.42
+          "amount": 77.52
         },
         "A110": {
           "name": "Gazyağı",
@@ -552,7 +552,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 88.6
+          "amount": 91.84
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -576,13 +576,13 @@
       "provinceName": "BAYBURT",
       "districtCode": "069001",
       "districtName": "MERKEZ",
-      "gasoline": 76.71,
-      "diesel": 87.81,
+      "gasoline": 76.81,
+      "diesel": 91.05,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.71
+          "amount": 76.81
         },
         "A110": {
           "name": "Gazyağı",
@@ -592,7 +592,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.81
+          "amount": 91.05
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -616,13 +616,13 @@
       "provinceName": "BİLECİK",
       "districtCode": "011001",
       "districtName": "MERKEZ",
-      "gasoline": 75.91,
-      "diesel": 86.77,
+      "gasoline": 76.01,
+      "diesel": 90.01,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 75.91
+          "amount": 76.01
         },
         "A110": {
           "name": "Gazyağı",
@@ -632,7 +632,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 86.77
+          "amount": 90.01
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -656,13 +656,13 @@
       "provinceName": "BİNGÖL",
       "districtCode": "012001",
       "districtName": "MERKEZ",
-      "gasoline": 77.51,
-      "diesel": 88.69,
+      "gasoline": 77.61,
+      "diesel": 91.93,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 77.51
+          "amount": 77.61
         },
         "A110": {
           "name": "Gazyağı",
@@ -672,7 +672,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 88.69
+          "amount": 91.93
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -696,13 +696,13 @@
       "provinceName": "BİTLİS",
       "districtCode": "013002",
       "districtName": "MERKEZ",
-      "gasoline": 77.56,
-      "diesel": 88.75,
+      "gasoline": 77.66,
+      "diesel": 91.99,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 77.56
+          "amount": 77.66
         },
         "A110": {
           "name": "Gazyağı",
@@ -712,7 +712,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 88.75
+          "amount": 91.99
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -736,13 +736,13 @@
       "provinceName": "BOLU",
       "districtCode": "014001",
       "districtName": "MERKEZ",
-      "gasoline": 76.03,
-      "diesel": 86.89,
+      "gasoline": 76.13,
+      "diesel": 90.13,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.03
+          "amount": 76.13
         },
         "A110": {
           "name": "Gazyağı",
@@ -752,7 +752,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 86.89
+          "amount": 90.13
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -776,13 +776,13 @@
       "provinceName": "BURDUR",
       "districtCode": "015001",
       "districtName": "MERKEZ",
-      "gasoline": 77.0,
-      "diesel": 88.17,
+      "gasoline": 77.1,
+      "diesel": 91.41,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 77.0
+          "amount": 77.1
         },
         "A110": {
           "name": "Gazyağı",
@@ -792,7 +792,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 88.17
+          "amount": 91.41
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -816,13 +816,13 @@
       "provinceName": "BURSA",
       "districtCode": "016001",
       "districtName": "MERKEZ",
-      "gasoline": 76.03,
-      "diesel": 86.91,
+      "gasoline": 76.13,
+      "diesel": 90.15,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.03
+          "amount": 76.13
         },
         "A110": {
           "name": "Gazyağı",
@@ -832,7 +832,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 86.91
+          "amount": 90.15
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -856,13 +856,13 @@
       "provinceName": "ÇANAKKALE",
       "districtCode": "017001",
       "districtName": "MERKEZ",
-      "gasoline": 76.6,
-      "diesel": 87.69,
+      "gasoline": 76.7,
+      "diesel": 90.93,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.6
+          "amount": 76.7
         },
         "A110": {
           "name": "Gazyağı",
@@ -872,7 +872,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.69
+          "amount": 90.93
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -896,13 +896,13 @@
       "provinceName": "ÇANKIRI",
       "districtCode": "018001",
       "districtName": "MERKEZ",
-      "gasoline": 76.35,
-      "diesel": 87.43,
+      "gasoline": 76.45,
+      "diesel": 90.67,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.35
+          "amount": 76.45
         },
         "A110": {
           "name": "Gazyağı",
@@ -912,7 +912,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.43
+          "amount": 90.67
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -936,13 +936,13 @@
       "provinceName": "ÇORUM",
       "districtCode": "019001",
       "districtName": "MERKEZ",
-      "gasoline": 76.55,
-      "diesel": 87.6,
+      "gasoline": 76.65,
+      "diesel": 90.84,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.55
+          "amount": 76.65
         },
         "A110": {
           "name": "Gazyağı",
@@ -952,7 +952,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.6
+          "amount": 90.84
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -976,13 +976,13 @@
       "provinceName": "DENİZLİ",
       "districtCode": "020001",
       "districtName": "MERKEZ",
-      "gasoline": 76.7,
-      "diesel": 87.84,
+      "gasoline": 76.8,
+      "diesel": 91.08,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.7
+          "amount": 76.8
         },
         "A110": {
           "name": "Gazyağı",
@@ -992,7 +992,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.84
+          "amount": 91.08
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -1016,13 +1016,13 @@
       "provinceName": "DİYARBAKIR",
       "districtCode": "021001",
       "districtName": "MERKEZ",
-      "gasoline": 77.41,
-      "diesel": 88.6,
+      "gasoline": 77.51,
+      "diesel": 91.84,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 77.41
+          "amount": 77.51
         },
         "A110": {
           "name": "Gazyağı",
@@ -1032,7 +1032,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 88.6
+          "amount": 91.84
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -1056,13 +1056,13 @@
       "provinceName": "DÜZCE",
       "districtCode": "081001",
       "districtName": "MERKEZ",
-      "gasoline": 75.87,
-      "diesel": 86.74,
+      "gasoline": 75.97,
+      "diesel": 89.98,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 75.87
+          "amount": 75.97
         },
         "A110": {
           "name": "Gazyağı",
@@ -1072,7 +1072,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 86.74
+          "amount": 89.98
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -1096,13 +1096,13 @@
       "provinceName": "EDİRNE",
       "districtCode": "022003",
       "districtName": "MERKEZ",
-      "gasoline": 76.07,
-      "diesel": 87.17,
+      "gasoline": 76.17,
+      "diesel": 90.41,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.07
+          "amount": 76.17
         },
         "A110": {
           "name": "Gazyağı",
@@ -1112,7 +1112,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.17
+          "amount": 90.41
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -1136,13 +1136,13 @@
       "provinceName": "ELAZIĞ",
       "districtCode": "023001",
       "districtName": "MERKEZ",
-      "gasoline": 77.56,
-      "diesel": 88.73,
+      "gasoline": 77.66,
+      "diesel": 91.97,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 77.56
+          "amount": 77.66
         },
         "A110": {
           "name": "Gazyağı",
@@ -1152,7 +1152,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 88.73
+          "amount": 91.97
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -1176,13 +1176,13 @@
       "provinceName": "ERZİNCAN",
       "districtCode": "024001",
       "districtName": "MERKEZ",
-      "gasoline": 76.95,
-      "diesel": 88.05,
+      "gasoline": 77.05,
+      "diesel": 91.29,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.95
+          "amount": 77.05
         },
         "A110": {
           "name": "Gazyağı",
@@ -1192,7 +1192,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 88.05
+          "amount": 91.29
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -1216,13 +1216,13 @@
       "provinceName": "ERZURUM",
       "districtCode": "025001",
       "districtName": "MERKEZ",
-      "gasoline": 77.0,
-      "diesel": 88.11,
+      "gasoline": 77.1,
+      "diesel": 91.35,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 77.0
+          "amount": 77.1
         },
         "A110": {
           "name": "Gazyağı",
@@ -1232,7 +1232,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 88.11
+          "amount": 91.35
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -1256,13 +1256,13 @@
       "provinceName": "ESKİŞEHİR",
       "districtCode": "026001",
       "districtName": "MERKEZ",
-      "gasoline": 76.22,
-      "diesel": 87.1,
+      "gasoline": 76.32,
+      "diesel": 90.34,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.22
+          "amount": 76.32
         },
         "A110": {
           "name": "Gazyağı",
@@ -1272,7 +1272,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.1
+          "amount": 90.34
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -1296,13 +1296,13 @@
       "provinceName": "GAZİANTEP",
       "districtCode": "027001",
       "districtName": "MERKEZ",
-      "gasoline": 76.92,
-      "diesel": 87.98,
+      "gasoline": 77.02,
+      "diesel": 91.22,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.92
+          "amount": 77.02
         },
         "A110": {
           "name": "Gazyağı",
@@ -1312,7 +1312,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.98
+          "amount": 91.22
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -1336,13 +1336,13 @@
       "provinceName": "GİRESUN",
       "districtCode": "028001",
       "districtName": "MERKEZ",
-      "gasoline": 76.76,
-      "diesel": 87.87,
+      "gasoline": 76.86,
+      "diesel": 91.11,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.76
+          "amount": 76.86
         },
         "A110": {
           "name": "Gazyağı",
@@ -1352,7 +1352,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.87
+          "amount": 91.11
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -1376,13 +1376,13 @@
       "provinceName": "GÜMÜŞHANE",
       "districtCode": "029002",
       "districtName": "MERKEZ",
-      "gasoline": 76.72,
-      "diesel": 87.81,
+      "gasoline": 76.82,
+      "diesel": 91.05,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.72
+          "amount": 76.82
         },
         "A110": {
           "name": "Gazyağı",
@@ -1392,7 +1392,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.81
+          "amount": 91.05
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -1416,13 +1416,13 @@
       "provinceName": "HAKKARİ",
       "districtCode": "030002",
       "districtName": "MERKEZ",
-      "gasoline": 77.57,
-      "diesel": 88.75,
+      "gasoline": 77.67,
+      "diesel": 91.99,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 77.57
+          "amount": 77.67
         },
         "A110": {
           "name": "Gazyağı",
@@ -1432,7 +1432,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 88.75
+          "amount": 91.99
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -1456,13 +1456,13 @@
       "provinceName": "HATAY",
       "districtCode": "031001",
       "districtName": "MERKEZ",
-      "gasoline": 76.68,
-      "diesel": 87.77,
+      "gasoline": 76.78,
+      "diesel": 91.01,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.68
+          "amount": 76.78
         },
         "A110": {
           "name": "Gazyağı",
@@ -1472,7 +1472,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.77
+          "amount": 91.01
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -1496,13 +1496,13 @@
       "provinceName": "IĞDIR",
       "districtCode": "076001",
       "districtName": "MERKEZ",
-      "gasoline": 77.49,
-      "diesel": 88.58,
+      "gasoline": 77.59,
+      "diesel": 91.82,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 77.49
+          "amount": 77.59
         },
         "A110": {
           "name": "Gazyağı",
@@ -1512,7 +1512,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 88.58
+          "amount": 91.82
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -1536,13 +1536,13 @@
       "provinceName": "ISPARTA",
       "districtCode": "032001",
       "districtName": "MERKEZ",
-      "gasoline": 77.05,
-      "diesel": 88.23,
+      "gasoline": 77.15,
+      "diesel": 91.47,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 77.05
+          "amount": 77.15
         },
         "A110": {
           "name": "Gazyağı",
@@ -1552,7 +1552,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 88.23
+          "amount": 91.47
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -1576,13 +1576,13 @@
       "provinceName": "İSTANBUL ANADOLU",
       "districtCode": "034002",
       "districtName": "ANADOLU_Y_MERKEZ",
-      "gasoline": 74.79,
-      "diesel": 85.83,
+      "gasoline": 74.89,
+      "diesel": 89.07,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 74.79
+          "amount": 74.89
         },
         "A110": {
           "name": "Gazyağı",
@@ -1592,7 +1592,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 85.83
+          "amount": 89.07
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -1616,13 +1616,13 @@
       "provinceName": "İSTANBUL AVRUPA",
       "districtCode": "934004",
       "districtName": "MERKEZ",
-      "gasoline": 74.94,
-      "diesel": 85.95,
+      "gasoline": 75.04,
+      "diesel": 89.19,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 74.94
+          "amount": 75.04
         },
         "A110": {
           "name": "Gazyağı",
@@ -1632,7 +1632,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 85.95
+          "amount": 89.19
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -1656,13 +1656,13 @@
       "provinceName": "İZMİR",
       "districtCode": "035001",
       "districtName": "MERKEZ",
-      "gasoline": 76.23,
-      "diesel": 87.33,
+      "gasoline": 76.33,
+      "diesel": 90.57,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.23
+          "amount": 76.33
         },
         "A110": {
           "name": "Gazyağı",
@@ -1672,7 +1672,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.33
+          "amount": 90.57
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -1696,13 +1696,13 @@
       "provinceName": "KAHRAMANMARAŞ",
       "districtCode": "046001",
       "districtName": "MERKEZ",
-      "gasoline": 76.9,
-      "diesel": 88.01,
+      "gasoline": 77.0,
+      "diesel": 91.25,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.9
+          "amount": 77.0
         },
         "A110": {
           "name": "Gazyağı",
@@ -1712,7 +1712,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 88.01
+          "amount": 91.25
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -1736,13 +1736,13 @@
       "provinceName": "KARABÜK",
       "districtCode": "078001",
       "districtName": "MERKEZ",
-      "gasoline": 76.28,
-      "diesel": 87.16,
+      "gasoline": 76.38,
+      "diesel": 90.4,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.28
+          "amount": 76.38
         },
         "A110": {
           "name": "Gazyağı",
@@ -1752,7 +1752,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.16
+          "amount": 90.4
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -1776,13 +1776,13 @@
       "provinceName": "KARAMAN",
       "districtCode": "070001",
       "districtName": "MERKEZ",
-      "gasoline": 76.83,
-      "diesel": 87.92,
+      "gasoline": 76.93,
+      "diesel": 91.16,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.83
+          "amount": 76.93
         },
         "A110": {
           "name": "Gazyağı",
@@ -1792,7 +1792,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.92
+          "amount": 91.16
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -1816,13 +1816,13 @@
       "provinceName": "KARS",
       "districtCode": "036001",
       "districtName": "MERKEZ",
-      "gasoline": 77.01,
-      "diesel": 88.11,
+      "gasoline": 77.11,
+      "diesel": 91.35,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 77.01
+          "amount": 77.11
         },
         "A110": {
           "name": "Gazyağı",
@@ -1832,7 +1832,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 88.11
+          "amount": 91.35
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -1856,13 +1856,13 @@
       "provinceName": "KASTAMONU",
       "districtCode": "037001",
       "districtName": "MERKEZ",
-      "gasoline": 76.65,
-      "diesel": 87.7,
+      "gasoline": 76.75,
+      "diesel": 90.94,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.65
+          "amount": 76.75
         },
         "A110": {
           "name": "Gazyağı",
@@ -1872,7 +1872,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.7
+          "amount": 90.94
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -1896,13 +1896,13 @@
       "provinceName": "KAYSERİ",
       "districtCode": "038001",
       "districtName": "MERKEZ",
-      "gasoline": 76.95,
-      "diesel": 88.03,
+      "gasoline": 77.05,
+      "diesel": 91.27,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.95
+          "amount": 77.05
         },
         "A110": {
           "name": "Gazyağı",
@@ -1912,7 +1912,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 88.03
+          "amount": 91.27
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -1936,13 +1936,13 @@
       "provinceName": "KIRIKKALE",
       "districtCode": "071001",
       "districtName": "MERKEZ",
-      "gasoline": 76.25,
-      "diesel": 87.32,
+      "gasoline": 76.35,
+      "diesel": 90.56,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.25
+          "amount": 76.35
         },
         "A110": {
           "name": "Gazyağı",
@@ -1952,7 +1952,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.32
+          "amount": 90.56
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -1976,13 +1976,13 @@
       "provinceName": "KIRKLARELİ",
       "districtCode": "039001",
       "districtName": "MERKEZ",
-      "gasoline": 76.06,
-      "diesel": 87.15,
+      "gasoline": 76.16,
+      "diesel": 90.39,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.06
+          "amount": 76.16
         },
         "A110": {
           "name": "Gazyağı",
@@ -1992,7 +1992,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.15
+          "amount": 90.39
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -2016,13 +2016,13 @@
       "provinceName": "KIRŞEHİR",
       "districtCode": "040001",
       "districtName": "MERKEZ",
-      "gasoline": 76.29,
-      "diesel": 87.38,
+      "gasoline": 76.39,
+      "diesel": 90.62,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.29
+          "amount": 76.39
         },
         "A110": {
           "name": "Gazyağı",
@@ -2032,7 +2032,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.38
+          "amount": 90.62
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -2056,13 +2056,13 @@
       "provinceName": "KİLİS",
       "districtCode": "079001",
       "districtName": "MERKEZ",
-      "gasoline": 76.65,
-      "diesel": 87.75,
+      "gasoline": 76.75,
+      "diesel": 90.99,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.65
+          "amount": 76.75
         },
         "A110": {
           "name": "Gazyağı",
@@ -2072,7 +2072,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.75
+          "amount": 90.99
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -2096,13 +2096,13 @@
       "provinceName": "KOCAELİ",
       "districtCode": "041001",
       "districtName": "MERKEZ",
-      "gasoline": 75.39,
-      "diesel": 86.27,
+      "gasoline": 75.49,
+      "diesel": 89.51,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 75.39
+          "amount": 75.49
         },
         "A110": {
           "name": "Gazyağı",
@@ -2112,7 +2112,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 86.27
+          "amount": 89.51
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -2136,13 +2136,13 @@
       "provinceName": "KONYA",
       "districtCode": "042001",
       "districtName": "MERKEZ",
-      "gasoline": 76.96,
-      "diesel": 88.18,
+      "gasoline": 77.06,
+      "diesel": 91.42,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.96
+          "amount": 77.06
         },
         "A110": {
           "name": "Gazyağı",
@@ -2152,7 +2152,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 88.18
+          "amount": 91.42
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -2176,13 +2176,13 @@
       "provinceName": "KÜTAHYA",
       "districtCode": "043001",
       "districtName": "MERKEZ",
-      "gasoline": 76.9,
-      "diesel": 87.78,
+      "gasoline": 77.0,
+      "diesel": 91.02,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.9
+          "amount": 77.0
         },
         "A110": {
           "name": "Gazyağı",
@@ -2192,7 +2192,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.78
+          "amount": 91.02
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -2216,13 +2216,13 @@
       "provinceName": "MALATYA",
       "districtCode": "044001",
       "districtName": "MERKEZ",
-      "gasoline": 77.12,
-      "diesel": 88.21,
+      "gasoline": 77.22,
+      "diesel": 91.45,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 77.12
+          "amount": 77.22
         },
         "A110": {
           "name": "Gazyağı",
@@ -2232,7 +2232,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 88.21
+          "amount": 91.45
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -2256,13 +2256,13 @@
       "provinceName": "MANİSA",
       "districtCode": "045001",
       "districtName": "MERKEZ",
-      "gasoline": 76.31,
-      "diesel": 87.4,
+      "gasoline": 76.41,
+      "diesel": 90.64,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.31
+          "amount": 76.41
         },
         "A110": {
           "name": "Gazyağı",
@@ -2272,7 +2272,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.4
+          "amount": 90.64
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -2296,13 +2296,13 @@
       "provinceName": "MARDİN",
       "districtCode": "047002",
       "districtName": "MERKEZ",
-      "gasoline": 77.43,
-      "diesel": 88.61,
+      "gasoline": 77.53,
+      "diesel": 91.85,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 77.43
+          "amount": 77.53
         },
         "A110": {
           "name": "Gazyağı",
@@ -2312,7 +2312,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 88.61
+          "amount": 91.85
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -2336,13 +2336,13 @@
       "provinceName": "MERSİN",
       "districtCode": "033001",
       "districtName": "MERKEZ",
-      "gasoline": 76.77,
-      "diesel": 87.84,
+      "gasoline": 76.87,
+      "diesel": 91.08,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.77
+          "amount": 76.87
         },
         "A110": {
           "name": "Gazyağı",
@@ -2352,7 +2352,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.84
+          "amount": 91.08
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -2376,13 +2376,13 @@
       "provinceName": "MUĞLA",
       "districtCode": "048001",
       "districtName": "MERKEZ",
-      "gasoline": 76.71,
-      "diesel": 87.83,
+      "gasoline": 76.81,
+      "diesel": 91.07,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.71
+          "amount": 76.81
         },
         "A110": {
           "name": "Gazyağı",
@@ -2392,7 +2392,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.83
+          "amount": 91.07
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -2416,13 +2416,13 @@
       "provinceName": "MUŞ",
       "districtCode": "049001",
       "districtName": "MERKEZ",
-      "gasoline": 77.56,
-      "diesel": 88.73,
+      "gasoline": 77.66,
+      "diesel": 91.97,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 77.56
+          "amount": 77.66
         },
         "A110": {
           "name": "Gazyağı",
@@ -2432,7 +2432,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 88.73
+          "amount": 91.97
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -2456,13 +2456,13 @@
       "provinceName": "NEVŞEHİR",
       "districtCode": "050001",
       "districtName": "MERKEZ",
-      "gasoline": 76.85,
-      "diesel": 87.94,
+      "gasoline": 76.95,
+      "diesel": 91.18,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.85
+          "amount": 76.95
         },
         "A110": {
           "name": "Gazyağı",
@@ -2472,7 +2472,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.94
+          "amount": 91.18
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -2496,13 +2496,13 @@
       "provinceName": "NİĞDE",
       "districtCode": "051001",
       "districtName": "MERKEZ",
-      "gasoline": 76.77,
-      "diesel": 87.85,
+      "gasoline": 76.87,
+      "diesel": 91.09,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.77
+          "amount": 76.87
         },
         "A110": {
           "name": "Gazyağı",
@@ -2512,7 +2512,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.85
+          "amount": 91.09
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -2536,13 +2536,13 @@
       "provinceName": "ORDU",
       "districtCode": "052001",
       "districtName": "MERKEZ",
-      "gasoline": 76.56,
-      "diesel": 87.6,
+      "gasoline": 76.66,
+      "diesel": 90.84,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.56
+          "amount": 76.66
         },
         "A110": {
           "name": "Gazyağı",
@@ -2552,7 +2552,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.6
+          "amount": 90.84
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -2576,13 +2576,13 @@
       "provinceName": "OSMANİYE",
       "districtCode": "080001",
       "districtName": "MERKEZ",
-      "gasoline": 76.66,
-      "diesel": 87.76,
+      "gasoline": 76.76,
+      "diesel": 91.0,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.66
+          "amount": 76.76
         },
         "A110": {
           "name": "Gazyağı",
@@ -2592,7 +2592,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.76
+          "amount": 91.0
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -2616,13 +2616,13 @@
       "provinceName": "RİZE",
       "districtCode": "053001",
       "districtName": "MERKEZ",
-      "gasoline": 76.7,
-      "diesel": 87.79,
+      "gasoline": 76.8,
+      "diesel": 91.03,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.7
+          "amount": 76.8
         },
         "A110": {
           "name": "Gazyağı",
@@ -2632,7 +2632,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.79
+          "amount": 91.03
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -2656,13 +2656,13 @@
       "provinceName": "SAKARYA",
       "districtCode": "054001",
       "districtName": "MERKEZ",
-      "gasoline": 75.71,
-      "diesel": 86.57,
+      "gasoline": 75.81,
+      "diesel": 89.81,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 75.71
+          "amount": 75.81
         },
         "A110": {
           "name": "Gazyağı",
@@ -2672,7 +2672,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 86.57
+          "amount": 89.81
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -2696,13 +2696,13 @@
       "provinceName": "SAMSUN",
       "districtCode": "055001",
       "districtName": "MERKEZ",
-      "gasoline": 76.53,
-      "diesel": 87.59,
+      "gasoline": 76.63,
+      "diesel": 90.83,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.53
+          "amount": 76.63
         },
         "A110": {
           "name": "Gazyağı",
@@ -2712,7 +2712,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.59
+          "amount": 90.83
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -2736,13 +2736,13 @@
       "provinceName": "SİİRT",
       "districtCode": "056003",
       "districtName": "MERKEZ",
-      "gasoline": 77.46,
-      "diesel": 88.64,
+      "gasoline": 77.56,
+      "diesel": 91.88,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 77.46
+          "amount": 77.56
         },
         "A110": {
           "name": "Gazyağı",
@@ -2752,7 +2752,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 88.64
+          "amount": 91.88
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -2776,13 +2776,13 @@
       "provinceName": "SİNOP",
       "districtCode": "057001",
       "districtName": "MERKEZ",
-      "gasoline": 76.59,
-      "diesel": 87.65,
+      "gasoline": 76.69,
+      "diesel": 90.89,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.59
+          "amount": 76.69
         },
         "A110": {
           "name": "Gazyağı",
@@ -2792,7 +2792,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.65
+          "amount": 90.89
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -2816,13 +2816,13 @@
       "provinceName": "SİVAS",
       "districtCode": "058001",
       "districtName": "MERKEZ",
-      "gasoline": 76.95,
-      "diesel": 88.01,
+      "gasoline": 77.05,
+      "diesel": 91.25,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.95
+          "amount": 77.05
         },
         "A110": {
           "name": "Gazyağı",
@@ -2832,7 +2832,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 88.01
+          "amount": 91.25
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -2856,13 +2856,13 @@
       "provinceName": "ŞANLIURFA",
       "districtCode": "063001",
       "districtName": "MERKEZ",
-      "gasoline": 77.1,
-      "diesel": 88.19,
+      "gasoline": 77.2,
+      "diesel": 91.43,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 77.1
+          "amount": 77.2
         },
         "A110": {
           "name": "Gazyağı",
@@ -2872,7 +2872,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 88.19
+          "amount": 91.43
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -2896,13 +2896,13 @@
       "provinceName": "ŞIRNAK",
       "districtCode": "073002",
       "districtName": "MERKEZ",
-      "gasoline": 77.54,
-      "diesel": 88.73,
+      "gasoline": 77.64,
+      "diesel": 91.97,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 77.54
+          "amount": 77.64
         },
         "A110": {
           "name": "Gazyağı",
@@ -2912,7 +2912,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 88.73
+          "amount": 91.97
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -2936,13 +2936,13 @@
       "provinceName": "TEKİRDAĞ",
       "districtCode": "059001",
       "districtName": "MERKEZ",
-      "gasoline": 75.66,
-      "diesel": 86.75,
+      "gasoline": 75.76,
+      "diesel": 89.99,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 75.66
+          "amount": 75.76
         },
         "A110": {
           "name": "Gazyağı",
@@ -2952,7 +2952,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 86.75
+          "amount": 89.99
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -2976,13 +2976,13 @@
       "provinceName": "TOKAT",
       "districtCode": "060001",
       "districtName": "MERKEZ",
-      "gasoline": 76.59,
-      "diesel": 87.65,
+      "gasoline": 76.69,
+      "diesel": 90.89,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.59
+          "amount": 76.69
         },
         "A110": {
           "name": "Gazyağı",
@@ -2992,7 +2992,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.65
+          "amount": 90.89
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -3016,13 +3016,13 @@
       "provinceName": "TRABZON",
       "districtCode": "061001",
       "districtName": "MERKEZ",
-      "gasoline": 76.69,
-      "diesel": 87.78,
+      "gasoline": 76.79,
+      "diesel": 91.02,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.69
+          "amount": 76.79
         },
         "A110": {
           "name": "Gazyağı",
@@ -3032,7 +3032,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.78
+          "amount": 91.02
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -3056,13 +3056,13 @@
       "provinceName": "TUNCELİ",
       "districtCode": "062001",
       "districtName": "MERKEZ",
-      "gasoline": 77.54,
-      "diesel": 88.69,
+      "gasoline": 77.64,
+      "diesel": 91.93,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 77.54
+          "amount": 77.64
         },
         "A110": {
           "name": "Gazyağı",
@@ -3072,7 +3072,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 88.69
+          "amount": 91.93
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -3096,13 +3096,13 @@
       "provinceName": "UŞAK",
       "districtCode": "064001",
       "districtName": "MERKEZ",
-      "gasoline": 76.71,
-      "diesel": 87.81,
+      "gasoline": 76.81,
+      "diesel": 91.05,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.71
+          "amount": 76.81
         },
         "A110": {
           "name": "Gazyağı",
@@ -3112,7 +3112,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.81
+          "amount": 91.05
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -3136,13 +3136,13 @@
       "provinceName": "VAN",
       "districtCode": "065001",
       "districtName": "MERKEZ",
-      "gasoline": 77.53,
-      "diesel": 88.65,
+      "gasoline": 77.63,
+      "diesel": 91.89,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 77.53
+          "amount": 77.63
         },
         "A110": {
           "name": "Gazyağı",
@@ -3152,7 +3152,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 88.65
+          "amount": 91.89
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -3176,13 +3176,13 @@
       "provinceName": "YALOVA",
       "districtCode": "077001",
       "districtName": "MERKEZ",
-      "gasoline": 75.67,
-      "diesel": 86.55,
+      "gasoline": 75.77,
+      "diesel": 89.79,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 75.67
+          "amount": 75.77
         },
         "A110": {
           "name": "Gazyağı",
@@ -3192,7 +3192,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 86.55
+          "amount": 89.79
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -3216,13 +3216,13 @@
       "provinceName": "YOZGAT",
       "districtCode": "066001",
       "districtName": "MERKEZ",
-      "gasoline": 76.63,
-      "diesel": 87.71,
+      "gasoline": 76.73,
+      "diesel": 90.95,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.63
+          "amount": 76.73
         },
         "A110": {
           "name": "Gazyağı",
@@ -3232,7 +3232,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.71
+          "amount": 90.95
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
@@ -3256,13 +3256,13 @@
       "provinceName": "ZONGULDAK",
       "districtCode": "067001",
       "districtName": "MERKEZ",
-      "gasoline": 76.22,
-      "diesel": 87.1,
+      "gasoline": 76.32,
+      "diesel": 90.34,
       "products": {
         "A100": {
           "name": "Kurşunsuz Benzin 95",
           "shortName": "KURS",
-          "amount": 76.22
+          "amount": 76.32
         },
         "A110": {
           "name": "Gazyağı",
@@ -3272,7 +3272,7 @@
         "A121": {
           "name": "Motorin UltraForce",
           "shortName": "MT_ULT",
-          "amount": 87.1
+          "amount": 90.34
         },
         "A201": {
           "name": "Kalorifer Yakıtı",
