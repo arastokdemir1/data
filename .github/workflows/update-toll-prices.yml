@@ -2,9 +2,11 @@ name: Update toll prices
 
 on:
   workflow_dispatch:          # Manuel tetikle
+  push:                       # Türkiye'den yeni kopya gelince hemen yayınla
+    branches: [main]
+    paths: ["tarife-pdf/**"]
   schedule:
-    # Her gün: KGM'ye bir gün ulaşılamazsa ertesi gün yeniden denenir ve yılbaşı/temmuz
-    # zammı en geç bir gün içinde yayına girer. Fiyat değişmediyse commit atılmaz.
+    # Her gün depodaki kopyayı denetler; kopya 7 günden eskiyse kayıt açtırır.
     - cron: "23 3 * * *"
 
 permissions:

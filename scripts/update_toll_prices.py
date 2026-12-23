@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """CarLog — Otomatik gişe fiyatı güncelleyici (resmî KGM PDF tabloları)."""
 from __future__ import annotations
-import argparse, io, json, os, re, subprocess, sys, time
+import argparse, hashlib, io, json, os, re, subprocess, sys, time
 from concurrent.futures import ThreadPoolExecutor
-from datetime import date
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 def ensure_deps():
@@ -187,13 +187,76 @@ def prefetch(url_lists: list[list[str]]) -> None:
     """Bütün PDF'leri dörderli indirir. KGM zaman zaman çok yavaş; 14 ve 21 Aralık 2026'da
     dosyaları tek tek (ve iki kez) indirmek 15 dakikalık süreyi aştı."""
     started = time.monotonic()
-    unique = list({tuple(urls): urls for urls in url_lists}.values())
+    by_first: dict[str, list[str]] = {}
+    for urls in url_lists:                       # aynı dosya hem özet hem matris için istenir
+        if len(urls) > len(by_first.get(urls[0], [])):
+            by_first[urls[0]] = urls
+    unique = list(by_first.values())
     with ThreadPoolExecutor(max_workers=4) as pool:
         contents = list(pool.map(lambda urls: download_pdf(urls, cache=PDF_CACHE), unique))
     failed = [urls[0].rsplit("/", 1)[-1] for urls, content in zip(unique, contents) if not content]
     print(f"{len(unique) - len(failed)}/{len(unique)} PDF {time.monotonic() - started:.0f} sn'de indi", flush=True)
     if failed:
         raise RuntimeError(f"resmî PDF indirilemedi, hiçbir şey yayınlanmadı: {', '.join(failed)}")
+
+
+# ── Depodaki resmî dosya kopyası ─────────────────────────────────────────────
+#
+# KGM, GitHub sunucularını (ve yurt dışının çoğunu) engelliyor: 23 Aralık 2026'da beş
+# farklı sunucu türünün hiçbiri bağlanamadı. Dosyalar Türkiye'den `fetch_tariffs.py` ile
+# indirilip `tarife-pdf/` içine konur; burada yalnızca okunur. Kopya eskirse uyarı çıkar.
+STORE_DIR = "tarife-pdf"
+STORE_MAX_AGE_DAYS = 7
+
+
+def load_store(root: Path) -> float | None:
+    """Kopyayı PDF_CACHE'e yükler, yaşını (gün) döndürür. Bozuk kopya hatadır, kopya yoksa None."""
+    index_path = root / STORE_DIR / "kaynak.json"
+    if not index_path.exists():
+        return None
+    index = json.loads(index_path.read_text(encoding="utf-8"))
+    for url, entry in index["files"].items():
+        if entry is None:
+            PDF_CACHE[url] = None
+            continue
+        content = (root / STORE_DIR / entry["file"]).read_bytes()
+        if hashlib.sha256(content).hexdigest() != entry["sha256"]:
+            raise RuntimeError(f"depodaki kopya bozuk: {entry['file']}")
+        PDF_CACHE[url] = content
+    checked = datetime.fromisoformat(index["checkedAt"])
+    return (datetime.now(timezone.utc) - checked).total_seconds() / 86400
+
+
+def save_store(root: Path) -> list[str]:
+    """PDF_CACHE'i kopyaya yazar; içeriği değişen dosyaların adını döndürür."""
+    folder = root / STORE_DIR
+    folder.mkdir(exist_ok=True)
+    files: dict[str, dict | None] = {}
+    changed = []
+    for url, content in sorted(PDF_CACHE.items()):
+        if content is None:
+            files[url] = None
+            continue
+        year = re.search(r"/(\d{4})Gecis_Ucret/", url)
+        name = f"{year.group(1) if year else 'tarife'}-{url.rsplit('/', 1)[-1]}"
+        path = folder / name
+        if not path.exists() or path.read_bytes() != content:
+            path.write_bytes(content)
+            changed.append(name)
+        files[url] = {"file": name, "sha256": hashlib.sha256(content).hexdigest()}
+    keep = {entry["file"] for entry in files.values() if entry}
+    for stale in folder.glob("*.pdf"):
+        if stale.name not in keep:
+            stale.unlink()
+    index = {"checkedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"), "files": files}
+    (folder / "kaynak.json").write_text(json.dumps(index, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return changed
+
+
+def all_tariff_urls(root: Path) -> list[list[str]]:
+    corridors = json.loads((root / "toll_matrix_tr_v1.json").read_text(encoding="utf-8")).get("corridors", [])
+    return ([src["urls"] for src in PDF_SOURCES]
+            + [tariff_urls(cor["officialSource"]) for cor in corridors if cor.get("officialSource")])
 
 
 def resolved_url(urls: list[str]) -> str | None:
@@ -489,13 +552,19 @@ def regenerate_manifest(root: Path) -> None:
         check=True,
     )
 
-def warn_if_old_year() -> None:
-    """Yeni yılın dosyası yoksa sessiz kalma: fiyat eski yıldan okunuyor demektir."""
+def warn_if_outdated(store_age: float | None) -> None:
+    """Eski veriyle sessizce "başarılı" deme."""
+    problems = []
+    if store_age is not None and store_age > STORE_MAX_AGE_DAYS:
+        problems.append(f"Karayolları tarifesine {store_age:.0f} gündür bakılmadı; "
+                        "zam gelmişse yayındaki gişe fiyatları eski olabilir")
     old = sorted(url.rsplit("/", 1)[-1] for url, content in PDF_CACHE.items()
                  if content is not None and f"/{YEAR}Gecis_Ucret/" not in url)
-    if not old:
+    if old:
+        problems.append(f"KGM {YEAR} tarifesi bulunamadı, {len(old)} dosya eski yıldan okundu: {', '.join(old)}")
+    if not problems:
         return
-    message = f"KGM {YEAR} tarifesi bulunamadı, {len(old)} dosya eski yıldan okundu: {', '.join(old)}"
+    message = "; ".join(problems)
     print(f"::warning::{message}", flush=True)
     if output := os.getenv("GITHUB_OUTPUT"):
         with open(output, "a", encoding="utf-8") as handle:
@@ -510,9 +579,19 @@ def main() -> int:
     root = Path(args.root).resolve()
 
     if not args.no_pdf:
-        corridors = json.loads((root / "toll_matrix_tr_v1.json").read_text(encoding="utf-8")).get("corridors", [])
-        prefetch([src["urls"] for src in PDF_SOURCES]
-                 + [tariff_urls(cor["officialSource"]) for cor in corridors if cor.get("officialSource")])
+        store_age = load_store(root)
+        if store_age is None:
+            prefetch(all_tariff_urls(root))
+        else:
+            print(f"Depodaki resmî kopya kullanılıyor ({store_age:.1f} gün önce kontrol edildi)", flush=True)
+            for url in (url for urls in all_tariff_urls(root) for url in urls):
+                PDF_CACHE.setdefault(url, None)   # kopyada olmayanı ağda arama (yılbaşı: yeni klasör)
+            missing = [urls[0] for urls in all_tariff_urls(root)
+                       if resolved_url(urls) is None]
+            if missing:
+                raise RuntimeError(f"depodaki kopyada eksik dosya: {', '.join(sorted(set(missing)))}")
+    else:
+        store_age = None
     pdf_fp, pdf_cor = ({}, {}) if args.no_pdf else scrape_pdfs()
 
     require_complete_scrape(pdf_fp, pdf_cor)
@@ -529,7 +608,7 @@ def main() -> int:
         changed = update_existing_headlines(
             root / "tolls_v3_app_ready.json", headlines_from_matrices(matrix_path, matrices)) or changed
     changed = remove_zero_cost_matrix_edges(matrix_path) or changed
-    warn_if_old_year()
+    warn_if_outdated(store_age)
     if changed:
         regenerate_manifest(root)
     return 0

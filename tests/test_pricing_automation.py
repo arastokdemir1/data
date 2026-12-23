@@ -277,6 +277,39 @@ class TariffYearTests(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, "b.pdf"):
                 toll.prefetch([["a.pdf"], ["b.pdf"]])
 
+    def test_same_file_is_downloaded_once(self):
+        asked = []
+        with patch.object(toll, "download_pdf", side_effect=lambda urls, **_: asked.append(urls) or b"pdf"):
+            toll.prefetch([[self.NEW, self.OLD], [self.NEW], [self.NEW, self.OLD]])
+        self.assertEqual(asked, [[self.NEW, self.OLD]])
+
+    def test_store_round_trip_detects_corruption_and_remembers_missing(self):
+        body = b"%PDF" + b"x" * 3000
+        with tempfile.TemporaryDirectory() as directory, patch.object(toll, "PDF_CACHE", {self.NEW: None, self.OLD: body}):
+            root = Path(directory)
+            self.assertIsNone(toll.load_store(root))
+            self.assertEqual(toll.save_store(root), ["2026-x.pdf"])
+            self.assertEqual(toll.save_store(root), [])
+            toll.PDF_CACHE.clear()
+            self.assertLess(toll.load_store(root), 0.1)
+            self.assertEqual(toll.PDF_CACHE, {self.NEW: None, self.OLD: body})
+            (root / toll.STORE_DIR / "2026-x.pdf").write_bytes(b"%PDF bozuk")
+            with self.assertRaises(RuntimeError):
+                toll.load_store(root)
+
+    def test_old_store_or_old_year_raises_a_warning(self):
+        def warning(age, cache, year=2026):
+            with tempfile.TemporaryDirectory() as directory:
+                output = Path(directory) / "out"
+                output.write_text("")
+                with patch.object(toll, "PDF_CACHE", cache), patch.object(toll, "YEAR", year), \
+                     patch.dict(os.environ, {"GITHUB_OUTPUT": str(output)}):
+                    toll.warn_if_outdated(age)
+                return output.read_text()
+        self.assertEqual(warning(1, {self.OLD: b"x"}), "")
+        self.assertIn("9 gündür", warning(9, {self.OLD: b"x"}))
+        self.assertIn("2027 tarifesi bulunamadı", warning(1, {self.NEW: None, self.OLD: b"x"}, 2027))
+
     def test_slow_trickle_is_cut_off(self):
         class Slow:
             status_code = 200
