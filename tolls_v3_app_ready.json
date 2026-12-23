@@ -1,6 +1,6 @@
 {
   "version": "2026.2-app-ready",
-  "lastUpdated": "2026-09-21",
+  "lastUpdated": "2026-12-23",
   "currency": "TRY",
   "sourcePolicy": "official_primary_with_matrix_ready_fallbacks",
   "notes": [
@@ -165,12 +165,12 @@
       "type": "state_motorway",
       "officialSource": "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2025Gecis_Ucret/GDH%20Anatolian%20Motorway%20%28%C3%87aml%C4%B1ca-Ak%C4%B1nc%C4%B1%20Section%29%20Toll%20Rates.pdf",
       "headlineFullTransitPrices": {
-        "1": 269.0,
-        "2": 311.0,
-        "3": 416.0,
-        "4": 538.0,
-        "5": 646.0,
-        "6": 108.0
+        "1": 338.0,
+        "2": 390.0,
+        "3": 522.0,
+        "4": 675.0,
+        "5": 811.0,
+        "6": 136.0
       },
       "stations": [
         "Anadolu (Çamlıca)",
@@ -577,12 +577,12 @@
       "type": "build_operate_transfer_motorway",
       "officialSource": "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2026Gecis_Ucret/16-Menemen-Aliaga-Candarli.pdf",
       "headlineFullTransitPrices": {
-        "1": 205.0,
-        "2": 340.0,
-        "3": 400.0,
-        "4": 525.0,
-        "5": 525.0,
-        "6": 50.0
+        "1": 240.0,
+        "2": 400.0,
+        "3": 470.0,
+        "4": 615.0,
+        "5": 615.0,
+        "6": 60.0
       },
       "stations": [
         "Menemen",

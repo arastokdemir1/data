@@ -1,6 +1,6 @@
 {
   "version": "pricing-manifest-v1",
-  "generatedAt": "2026-12-23T11:22:35.218105Z",
+  "generatedAt": "2026-12-23T12:08:36.649694Z",
   "repository": "arastokdemir1/data",
   "baseRawUrl": "https://raw.githubusercontent.com/arastokdemir1/data/main/",
   "refreshCadence": "github_actions_schedule_best_effort",
@@ -53,9 +53,9 @@
       "sourceType": "official_tariff_fallback",
       "refreshPolicy": "source_change_or_manual_tariff_update",
       "version": "2026.2-app-ready",
-      "lastUpdated": "2026-09-21",
+      "lastUpdated": "2026-12-23",
       "bytes": 19815,
-      "sha256": "bd34eeb6a60e5aa3b9f7ff85c3678c11833d95d20a863120a0b0fe32b3f92e38"
+      "sha256": "642912098e141b97a5849077f297dad284cedddde93cba1c2304b33c91ca860b"
     },
     {
       "id": "vehicle_profiles_tr_v1",
@@ -74,6 +74,6 @@
   "signature": {
     "algorithm": "ed25519",
     "keyId": "pricing-manifest-v1",
-    "value": "izC+/4dVZdk+6Pyw1fgZo5xvJxfoVNmwi1TtYigeN+2vAQCUB/lk0PGG6uRu+i9Ql3ZmF6MS+d7TDaeu5YIkCg=="
+    "value": "LWzuLGF8tb9BeyC5MMUJHxsJGeyJqzDIwxng+LlEa4YyYfesA7wnXeeHItsugNP9qnJ+taoI30nUDRNXdMDiDg=="
   }
 }
