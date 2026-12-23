@@ -217,6 +217,44 @@ def _cells_from_blocks(
     return cells
 
 
+def _require_matching_columns(table: list[list[Any]], names: list[str]) -> None:
+    """ÇIKIŞ sütunlarının adı ve sırası bizim istasyon listemizle aynı mı?
+
+    PDF bazı başlıkları harf harf dağıtıyor ("DÜZCES OARNG.ANİZE"); bu yüzden az sayıda
+    okunamayan başlığa izin var, ama kayma (yeni/çıkarılmış istasyon) hataya düşer.
+    """
+    wanted = [normalize_name(name) for name in names]
+    best = 0
+    for row in table[:6]:
+        header = [normalize_name(cell) for cell in row][-len(wanted):]
+        if len(header) == len(wanted):
+            best = max(best, sum(a == b for a, b in zip(header, wanted)))
+    if best < len(wanted) - 2:
+        raise MatrixExtractionError(f"çıkış sütunları değişmiş: {best}/{len(wanted)} eşleşti")
+
+
+def extract_triangular_matrix(
+    pdf_bytes: bytes, stations: list[tuple[str, str]], *, rows_without_column: frozenset[str]
+) -> dict:
+    """Bazı giriş satırlarının ÇIKIŞ sütunu olmayan üçgen tablo (Anadolu Otoyolu, O-4).
+
+    `rows_without_column`: normalize edilmiş satır adları; matriste yeri olmadığı için atlanır.
+    Her satırın son dolu hücresi köşegen olmalıdır; değilse satır yanlış istasyona eşlenmiştir.
+    """
+    names = [name for _, name in stations]
+    table = max(extract_tables(pdf_bytes), key=len, default=[])
+    _require_matching_columns(table, names)
+    blocks = [block for block in extract_blocks(table)
+              if normalize_name(block.get("name")) not in rows_without_column]
+    if len(blocks) < len(names) - 1:
+        raise MatrixExtractionError(f"{len(names)} satır beklendi, {len(blocks)} bulundu")
+    for entry, block in zip(_resolve_entry_indices(blocks, names), blocks):
+        filled = [i for i, value in enumerate(block["1"]) if value is not None]
+        if filled[-1] != entry:
+            raise MatrixExtractionError(f"{names[entry]}: satır ile köşegen uyuşmuyor")
+    return build_matrix(_cells_from_blocks(blocks, names), [station_id for station_id, _ in stations])
+
+
 def extract_corridor_matrix(
     pdf_bytes: bytes, stations: list[tuple[str, str]], *, text_rows: bool = False
 ) -> dict:

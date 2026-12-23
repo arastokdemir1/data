@@ -16,6 +16,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 import update_fuel_prices_opet as fuel
 import update_toll_prices as toll
+import report_health as health
 from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
 from validate_pricing_data import _canonical_manifest_payload, validate_manifest, validate_toll_file
 
@@ -145,6 +146,149 @@ class FuelAutomationTests(unittest.TestCase):
         self.assertEqual(compact, fresh_aytemiz)
         self.assertEqual(len(selected), 70)
         self.assertIn("Aytemiz", source)
+
+
+class HeldFuelTests(unittest.TestCase):
+    """2 Kasım–3 Aralık 2026: LPG 40,90 → 50,40 olunca benzin ve motorin de bir ay dondu."""
+
+    OLD = {"gasoline": 80.34, "diesel": 100.37, "lpg": 40.9}
+    RICH = {"districtPrices": districts(price=80.34)}
+
+    def setUp(self):
+        now = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
+        self.now = now
+        guard = patch.object(fuel, "ALLOW_LARGE_CHANGE", False)
+        guard.start(); self.addCleanup(guard.stop)
+
+    def lpg(self, po, aytemiz, third=None):
+        held = []
+        with patch.object(fuel, "fetch_po_lpg", return_value=po), \
+             patch.object(fuel, "fetch_aytemiz_lpg", return_value=aytemiz), \
+             patch.object(fuel, "fetch_hasanadiguzel", return_value={"diesel": None, "lpg": third}):
+            return fuel.select_verified_lpg(self.OLD, held), held
+
+    def select(self, opet, aytemiz, lpg=40.9):
+        held = []
+        def compact(pair): return fuel.CompactPrices(pair[0], pair[1], lpg, self.now)
+        def rows(pair):
+            return [{**row, "gasoline": pair[0], "diesel": pair[1]} for row in districts()]
+        with patch.object(fuel, "fetch_opet_prices", return_value=(compact(opet), rows(opet))), \
+             patch.object(fuel, "fetch_aytemiz_prices", return_value=(rows(aytemiz), self.now)):
+            result = fuel.select_verified_prices(lpg, self.OLD, self.RICH, held)
+        return result, held
+
+    def test_november_lpg_jump_no_longer_stops_gasoline_and_diesel(self):
+        lpg, held = self.lpg(50.4, None)
+        self.assertEqual(lpg, 40.9)
+        self.assertEqual(len(held), 1)
+        (compact, _, source, _), _ = self.select((78.0, 97.0), (78.1, 97.1), lpg)
+        self.assertEqual((compact.gasoline, compact.diesel, compact.lpg), (78.0, 97.0, 40.9))
+        self.assertIn("OPET", source)
+
+    def test_lpg_jump_is_published_when_second_source_agrees(self):
+        self.assertEqual(self.lpg(50.4, 50.9), (50.4, []))
+
+    def test_lpg_uses_the_other_source_when_only_one_jumped(self):
+        self.assertEqual(self.lpg(90.0, 41.5), (41.5, []))
+
+    def test_normal_lpg_move_needs_no_second_source(self):
+        self.assertEqual(self.lpg(42.0, None), (42.0, []))
+
+    def test_lpg_without_any_source_is_not_invented(self):
+        self.assertEqual(self.lpg(None, None), (None, []))
+
+    def test_real_price_rise_is_published_when_both_providers_agree(self):
+        (compact, _, _, _), held = self.select((96.0, 101.0), (96.4, 101.2))
+        self.assertEqual((compact.gasoline, compact.diesel), (96.0, 101.0))
+        self.assertEqual(held, [])
+
+    def test_wrong_provider_is_replaced_by_the_sane_one(self):
+        (compact, _, source, _), held = self.select((62.92, 65.10), (80.5, 100.2))
+        self.assertEqual((compact.gasoline, compact.diesel), (80.5, 100.2))
+        self.assertIn("Aytemiz", source)
+        self.assertEqual(held, [])
+
+    def test_only_the_unconfirmed_fuel_is_held_everywhere(self):
+        (compact, rows, _, _), held = self.select((60.0, 99.0), (110.0, 99.5))
+        self.assertEqual((compact.gasoline, compact.diesel), (80.34, 99.0))
+        self.assertEqual({row["gasoline"] for row in rows}, {80.34})
+        self.assertEqual({row["diesel"] for row in rows}, {99.0})
+        self.assertEqual(len(held), 1)
+        self.assertIn("Benzin", held[0])
+
+    def test_aytemiz_lpg_table_averages_istanbul(self):
+        payload = """<table><tbody>
+        <tr><td></td><td>İstanbul / Anadolu</td><td></td><td>46,42</td></tr>
+        <tr><td></td><td>İstanbul / Avrupa</td><td></td><td>46,72</td></tr>
+        <tr><td></td><td>İzmir</td><td></td><td>45,00</td></tr></tbody></table>"""
+        self.assertEqual(fuel.parse_aytemiz_lpg(payload), 46.57)
+
+
+class HealthReportTests(unittest.TestCase):
+    def test_streak_ignores_running_and_stops_at_success(self):
+        runs = [{"status": "in_progress", "conclusion": ""}, {"status": "completed", "conclusion": "failure"},
+                {"status": "completed", "conclusion": "cancelled"}, {"status": "completed", "conclusion": "success"},
+                {"status": "completed", "conclusion": "failure"}]
+        self.assertEqual(health.consecutive_failures(runs), 2)
+
+    def test_opens_once_and_closes_on_recovery(self):
+        def act(**kwargs):
+            return health.decide(**{"ok": False, "warning": "", "previous_failures": 0, "threshold": 3, "has_open": False, **kwargs})
+        self.assertEqual(act(previous_failures=1), "bekle")
+        self.assertEqual(act(previous_failures=2), "ac")
+        self.assertEqual(act(previous_failures=9, has_open=True), "bekle")
+        self.assertEqual(act(ok=True, warning="LPG tutuldu"), "ac")
+        self.assertEqual(act(ok=True, warning="LPG tutuldu", has_open=True), "bekle")
+        self.assertEqual(act(ok=True, has_open=True), "kapat")
+        self.assertEqual(act(ok=True), "bekle")
+
+
+class TariffYearTests(unittest.TestCase):
+    OLD = "https://kgm.test/2026Gecis_Ucret/x.pdf"
+    NEW = "https://kgm.test/2027Gecis_Ucret/x.pdf"
+
+    @staticmethod
+    def response(status, content=b""):
+        return type("Response", (), {"status_code": status, "content": content})()
+
+    def test_new_year_folder_is_tried_first(self):
+        with patch.object(toll, "YEAR", 2027):
+            self.assertEqual(toll.tariff_urls(self.OLD), [self.NEW, self.OLD])
+        with patch.object(toll, "YEAR", 2026):
+            self.assertEqual(toll.tariff_urls(self.OLD), [self.OLD])
+
+    def test_missing_new_folder_falls_back_to_old_year(self):
+        body = b"%PDF" + b"x" * 3000
+        def getter(url, **_):
+            return self.response(404) if url == self.NEW else self.response(200, body)
+        self.assertEqual(toll.download_pdf([self.NEW, self.OLD], getter=getter, sleeper=lambda _: None), body)
+
+    def test_connection_failure_never_falls_back_to_old_prices(self):
+        asked = []
+        def getter(url, **_):
+            asked.append(url)
+            raise toll.requests.ConnectionError("kapalı")
+        self.assertIsNone(toll.download_pdf([self.NEW, self.OLD], getter=getter, sleeper=lambda _: None))
+        self.assertEqual(set(asked), {self.NEW})
+
+    def test_one_missing_file_stops_the_whole_update(self):
+        with patch.object(toll, "download_pdf", side_effect=lambda urls, **_: None if "b" in urls[0] else b"pdf"):
+            toll.prefetch([["a.pdf"]])
+            with self.assertRaisesRegex(RuntimeError, "b.pdf"):
+                toll.prefetch([["a.pdf"], ["b.pdf"]])
+
+    def test_slow_trickle_is_cut_off(self):
+        class Slow:
+            status_code = 200
+            def iter_content(self, _):
+                while True:
+                    yield b"x"
+            def close(self): pass
+        clock = iter(range(0, 10_000, 30))
+        with patch.object(toll.requests, "get", return_value=Slow()), \
+             patch.object(toll.time, "monotonic", side_effect=lambda: next(clock)):
+            with self.assertRaises(toll.requests.Timeout):
+                toll._get_with_deadline("https://kgm.test", headers={}, timeout=(1, 1))
 
 
 class TollAutomationTests(unittest.TestCase):

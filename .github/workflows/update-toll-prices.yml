@@ -3,10 +3,14 @@ name: Update toll prices
 on:
   workflow_dispatch:          # Manuel tetikle
   schedule:
-    - cron: "0 3 * * 1"      # Her Pazartesi 03:00 UTC (KGM fiyatları genelde Ocak'ta değişir, haftalık kontrol yeterli)
+    # Her gün: KGM'ye bir gün ulaşılamazsa ertesi gün yeniden denenir ve yılbaşı/temmuz
+    # zammı en geç bir gün içinde yayına girer. Fiyat değişmediyse commit atılmaz.
+    - cron: "23 3 * * *"
 
 permissions:
   contents: write
+  issues: write     # bozulunca haber ver
+  actions: read     # üst üste kaç koşu bozuk
 
 concurrency:
   # Both pricing writers target main; serialize them across workflows.
@@ -40,11 +44,13 @@ jobs:
         run: python -m unittest discover -s tests -v
 
       - name: Run toll price updater
+        id: guncelle
+        timeout-minutes: 11
         # continue-on-error KALDIRILDI: script zaten "gerçek scrape hatası" (exit 1)
         # ile "bu hafta fiyat değişmedi" (exit 0) durumunu ayırt ediyor. Maskeleme
         # yalnızca gerçek hataları gizliyordu — haftalarca sessizce hiç veri
         # güncellemeden yeşil görünmesine yol açtı (CarLog gişe bug'ının kök nedeni).
-        run: python scripts/update_toll_prices.py --root .
+        run: python -u scripts/update_toll_prices.py --root .
 
       - name: Sign pricing manifest
         env:
@@ -64,5 +70,20 @@ jobs:
             echo "No verified toll-price change to commit."
           else
             git commit -m "Update verified toll prices"
-            git push
+            # GitHub'ın geçici sunucu hatası (26 Ekim) koşuyu düşürmesin.
+            for deneme in 1 2 3; do
+              git push && exit 0
+              sleep $((deneme * 10))
+            done
+            exit 1
           fi
+
+      - name: Report health
+        if: always()
+        continue-on-error: true   # haber verilemezse veri akışı bozuk sayılmasın
+        env:
+          GH_TOKEN: ${{ github.token }}
+          UYARI: ${{ steps.guncelle.outputs.uyari }}
+        run: |
+          python3 scripts/report_health.py --workflow update-toll-prices.yml --name "Gişe fiyatı" \
+            --status "${{ job.status }}" --warning "$UYARI" --threshold 2

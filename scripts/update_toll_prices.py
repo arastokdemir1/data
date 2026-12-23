@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """CarLog — Otomatik gişe fiyatı güncelleyici (resmî KGM PDF tabloları)."""
 from __future__ import annotations
-import argparse, io, json, re, subprocess, sys, time
+import argparse, io, json, os, re, subprocess, sys, time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from pathlib import Path
 
@@ -114,28 +115,90 @@ PDF_SOURCES = [
       f"https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/{YEAR-1}Gecis_Ucret/6-Izmir-Cesme.pdf"]},
 ]
 
+CONNECT_TIMEOUT, READ_TIMEOUT, DOWNLOAD_DEADLINE = 15, 30, 90   # saniye
+
+
+def _get_with_deadline(url: str, *, headers: dict, timeout) -> requests.Response:
+    """`timeout` yalnızca iki paket arasını sınırlar; damla damla gelen dosya işi saatlerce
+    tutabilir. Burada dosyanın TAMAMI için de üst sınır var."""
+    started = time.monotonic()
+    response = requests.get(url, headers=headers, timeout=timeout, stream=True)
+    chunks = []
+    for chunk in response.iter_content(64 * 1024):
+        chunks.append(chunk)
+        if time.monotonic() - started > DOWNLOAD_DEADLINE:
+            response.close()
+            raise requests.Timeout(f"{DOWNLOAD_DEADLINE} sn içinde inmedi")
+    response._content = b"".join(chunks)
+    return response
+
+
+# url → içerik; None = o adreste dosya yok (4xx). Aynı PDF iki kez indirilmesin diye.
+PDF_CACHE: dict[str, bytes | None] = {}
+
+
 def download_pdf(
     urls: list[str],
     *,
     attempts: int = 3,
-    getter=requests.get,
+    getter=_get_with_deadline,
     sleeper=time.sleep,
+    cache: dict[str, bytes | None] | None = None,
 ) -> bytes | None:
+    """Adresleri sırayla dener. Sonraki (eski yıl) adrese YALNIZCA dosya yoksa geçilir:
+    geçici bir bağlantı hatasında eski yıla düşmek, eski fiyatı "başarılı" diye yayınlardı."""
     for url in urls:
+        if cache is not None and url in cache:
+            if cache[url] is not None:
+                return cache[url]
+            continue
+        missing = False
         for attempt in range(attempts):
+            started = time.monotonic()
             try:
-                r = getter(url, headers=HEADERS, timeout=30)
-                if r.status_code == 200 and len(r.content) > 2000:
+                r = getter(url, headers=HEADERS, timeout=(CONNECT_TIMEOUT, READ_TIMEOUT))
+                if r.status_code == 200 and len(r.content) > 2000 and r.content.startswith(b"%PDF"):
+                    if cache is not None:
+                        cache[url] = r.content
                     return r.content
-                # 404 gibi kalıcı cevapta aynı adresi tekrar tekrar deneme;
-                # bir önceki yılın yedeğine geç.
+                reason = f"HTTP {r.status_code}, {len(r.content)} bayt"
                 if 400 <= r.status_code < 500 and r.status_code != 429:
+                    missing = True
                     break
-            except requests.RequestException:
-                pass
+            except requests.RequestException as error:
+                reason = f"{type(error).__name__}: {error}"
+            print(f"  … deneme {attempt + 1}/{attempts} {time.monotonic() - started:.0f} sn: {reason[:200]}", flush=True)
             if attempt + 1 < attempts:
-                sleeper(2 ** attempt)
+                sleeper(5 * 3 ** attempt)
+        if not missing:
+            return None
+        if cache is not None:
+            cache[url] = None
     return None
+
+
+def tariff_urls(url: str) -> list[str]:
+    """Kayıtlı adresin bu yılki klasörü, yoksa kayıtlı olanı."""
+    current = re.sub(r"/\d{4}Gecis_Ucret/", f"/{YEAR}Gecis_Ucret/", url)
+    return [current] if current == url else [current, url]
+
+
+def prefetch(url_lists: list[list[str]]) -> None:
+    """Bütün PDF'leri dörderli indirir. KGM zaman zaman çok yavaş; 14 ve 21 Aralık 2026'da
+    dosyaları tek tek (ve iki kez) indirmek 15 dakikalık süreyi aştı."""
+    started = time.monotonic()
+    unique = list({tuple(urls): urls for urls in url_lists}.values())
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        contents = list(pool.map(lambda urls: download_pdf(urls, cache=PDF_CACHE), unique))
+    failed = [urls[0].rsplit("/", 1)[-1] for urls, content in zip(unique, contents) if not content]
+    print(f"{len(unique) - len(failed)}/{len(unique)} PDF {time.monotonic() - started:.0f} sn'de indi", flush=True)
+    if failed:
+        raise RuntimeError(f"resmî PDF indirilemedi, hiçbir şey yayınlanmadı: {', '.join(failed)}")
+
+
+def resolved_url(urls: list[str]) -> str | None:
+    return next((url for url in urls if PDF_CACHE.get(url) is not None), None)
+
 
 def extract_price_rows(rows: list, *, highest_numeric: bool = False) -> dict | None:
     """Sınıf satırlarından fiyat çıkarır.
@@ -216,10 +279,11 @@ def extract_matrix(pdf_bytes: bytes) -> dict | None:
 def scrape_pdfs() -> tuple[dict, dict]:
     fp, cor = {}, {}
     for src in PDF_SOURCES:
-        print(f"PDF: {src['label']}...")
-        data = download_pdf(src["urls"])
+        print(f"PDF: {src['label']}...", flush=True)
+        data = download_pdf(src["urls"], cache=PDF_CACHE)
         if not data:
-            print("  ⚠️  İndirilemedi"); continue
+            # Eksik kaynakla zaten hiçbir şey yayınlanmıyor; kalan dosyaları beklemenin anlamı yok.
+            raise RuntimeError(f"{src['label']}: resmî PDF indirilemedi")
         fn = {
             "simple": extract_simple,
             "bridge_current": extract_bridge_current,
@@ -231,6 +295,8 @@ def scrape_pdfs() -> tuple[dict, dict]:
             target = fp if src["kind"] == "fixedPoint" else cor
             for target_id in target_ids:
                 target[target_id] = dict(prices)
+                if target_id in OFFICIAL_SOURCE_BY_ID and (used := resolved_url(src["urls"])):
+                    OFFICIAL_SOURCE_BY_ID[target_id] = used
                 print(f"  ✅ {target_id}: {prices}")
         else:
             print("  ⚠️  Fiyat çıkarılamadı")
@@ -243,14 +309,18 @@ def scrape_pdfs() -> tuple[dict, dict]:
 # eski kaldı ve 1915 Çanakkale tablosu baştan yanlıştı. Artık HER koridorun hücreleri
 # resmî PDF'ten yeniden üretiliyor.
 #
-# Kapsam dışı: `gdh_anatolia_o4` — PDF'te JSON'da olmayan istasyonlar (Doğu/Batı Hereke,
-# Gebze OSB…) var; istasyon kümesi elle uzlaştırılmadan hücreler yeniden yazılmaz.
+# `gdh_anatolia_o4`: üç giriş satırının (Gebze OSB, Batı Hereke, Batı İzmit) çıkış sütunu
+# yok; matriste yerleri olmadığı için atlanırlar. Tabloya yeni istasyon eklenirse hata verir.
 MATRIX_TEXT_MODE = {"aydin_denizli"}          # tablo çıkarıcı yerine pdftotext satırları
 MATRIX_O5 = "gebze_orhangazi_izmir_o5"        # iki kesimli, köprü gişeli özel düzen
-MATRIX_SKIPPED = {"gdh_anatolia_o4"}
+MATRIX_O4 = "gdh_anatolia_o4"
+O4_ROWS_WITHOUT_COLUMN = frozenset({"GEBZEORGSANBOLGELERI", "BATIHEREKE", "BATIIZMIT"})
 # Yeniden üretilmiş bir matris, eldeki matrisle bu orandan fazla hücrede farklıysa
 # yine de yazılır (zam/düzeltme meşrudur) ama sayısı çıktıya not edilir.
 MIN_CELL_COVERAGE = 0.95
+
+
+MATRIX_SOURCES: dict[str, str] = {}   # koridor → fiyatın gerçekten okunduğu adres
 
 
 def scrape_matrices(matrix_path: Path) -> dict[str, dict]:
@@ -259,20 +329,21 @@ def scrape_matrices(matrix_path: Path) -> dict[str, dict]:
     result: dict[str, dict] = {}
     for corridor in data.get("corridors", []):
         cid = corridor["id"]
-        if cid in MATRIX_SKIPPED:
-            print(f"Matris: {cid} atlandı (elle uzlaştırma gerekli).")
-            continue
         url = corridor.get("officialSource")
         if not url:
             raise RuntimeError(f"{cid}: resmî kaynak adresi yok")
-        print(f"Matris PDF: {cid}...")
-        pdf_bytes = download_pdf([url])
+        print(f"Matris PDF: {cid}...", flush=True)
+        urls = tariff_urls(url)
+        pdf_bytes = download_pdf(urls, cache=PDF_CACHE)
         if not pdf_bytes:
             raise RuntimeError(f"{cid}: resmî PDF indirilemedi ({url})")
         stations = [(station["id"], station["name"]) for station in corridor["stations"]]
         station_ids = [station_id for station_id, _ in stations]
         if cid == MATRIX_O5:
             matrix = matrix_extract.extract_o5_matrix(pdf_bytes, station_ids)
+        elif cid == MATRIX_O4:
+            matrix = matrix_extract.extract_triangular_matrix(
+                pdf_bytes, stations, rows_without_column=O4_ROWS_WITHOUT_COLUMN)
         else:
             matrix = matrix_extract.extract_corridor_matrix(
                 pdf_bytes, stations, text_rows=cid in MATRIX_TEXT_MODE)
@@ -285,6 +356,8 @@ def scrape_matrices(matrix_path: Path) -> dict[str, dict]:
             raise RuntimeError(f"{cid}: matris eksik ({cells}/{possible} hücre, mevcut {existing})")
         matrix_extract.validate_matrix(cid, matrix)
         result[cid] = matrix
+        if used := resolved_url(urls):
+            MATRIX_SOURCES[cid] = used
         print(f"  ✅ {cid}: {cells} hücre")
     return result
 
@@ -305,6 +378,8 @@ def update_matrix_cells(path: Path, matrices: dict[str, dict]) -> bool:
         if cid in matrices and corridor.get("matrix") != matrices[cid]:
             corridor["matrix"] = matrices[cid]
             changed_ids.append(cid)
+        if cid in matrices and cid in MATRIX_SOURCES:
+            corridor["officialSource"] = MATRIX_SOURCES[cid]
     if not changed_ids:
         print(f"ℹ️  {path.name}: matris hücreleri değişmedi.")
         return False
@@ -341,6 +416,30 @@ def update_v3(path: Path, fp_prices: dict, cor_prices: dict) -> bool:
     else:
         print(f"ℹ️  {path.name} değişmedi.")
     return changed
+
+
+def headlines_from_matrices(matrix_path: Path, matrices: dict[str, dict]) -> dict[str, dict]:
+    """Ayrı özet kaynağı olmayan koridorların tam geçiş ücreti (ilk → son istasyon).
+
+    Yedek dosyada O-4 2025 fiyatıyla (269 ₺), Menemen 205 ₺ ile kalmıştı.
+    """
+    result: dict[str, dict] = {}
+    for corridor in json.loads(matrix_path.read_text(encoding="utf-8")).get("corridors", []):
+        cid, stations = corridor["id"], corridor.get("stations") or []
+        if cid in EXPECTED_CORRIDOR_IDS or cid not in matrices or len(stations) < 2:
+            continue
+        price = matrices[cid].get(stations[0]["id"], {}).get(stations[-1]["id"])
+        if price:
+            result[cid] = dict(price)
+    return result
+
+
+def update_existing_headlines(path: Path, headlines: dict[str, dict]) -> bool:
+    """Yalnızca dosyada zaten özet ücreti olan koridorları günceller."""
+    if not path.exists(): return False
+    corridors = json.loads(path.read_text(encoding="utf-8")).get("corridors", [])
+    present = {cor["id"] for cor in corridors if cor.get("headlineFullTransitPrices")}
+    return update_v3(path, {}, {cid: price for cid, price in headlines.items() if cid in present})
 
 
 def remove_zero_cost_matrix_edges(path: Path) -> bool:
@@ -390,6 +489,19 @@ def regenerate_manifest(root: Path) -> None:
         check=True,
     )
 
+def warn_if_old_year() -> None:
+    """Yeni yılın dosyası yoksa sessiz kalma: fiyat eski yıldan okunuyor demektir."""
+    old = sorted(url.rsplit("/", 1)[-1] for url, content in PDF_CACHE.items()
+                 if content is not None and f"/{YEAR}Gecis_Ucret/" not in url)
+    if not old:
+        return
+    message = f"KGM {YEAR} tarifesi bulunamadı, {len(old)} dosya eski yıldan okundu: {', '.join(old)}"
+    print(f"::warning::{message}", flush=True)
+    if output := os.getenv("GITHUB_OUTPUT"):
+        with open(output, "a", encoding="utf-8") as handle:
+            handle.write(f"uyari={message}\n")
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--root", default=".")
@@ -397,6 +509,10 @@ def main() -> int:
     args = parser.parse_args()
     root = Path(args.root).resolve()
 
+    if not args.no_pdf:
+        corridors = json.loads((root / "toll_matrix_tr_v1.json").read_text(encoding="utf-8")).get("corridors", [])
+        prefetch([src["urls"] for src in PDF_SOURCES]
+                 + [tariff_urls(cor["officialSource"]) for cor in corridors if cor.get("officialSource")])
     pdf_fp, pdf_cor = ({}, {}) if args.no_pdf else scrape_pdfs()
 
     require_complete_scrape(pdf_fp, pdf_cor)
@@ -408,8 +524,12 @@ def main() -> int:
     matrix_path = root / "toll_matrix_tr_v1.json"
     changed = update_v3(matrix_path, pdf_fp, pdf_cor) or changed
     if not args.no_pdf:
-        changed = update_matrix_cells(matrix_path, scrape_matrices(matrix_path)) or changed
+        matrices = scrape_matrices(matrix_path)
+        changed = update_matrix_cells(matrix_path, matrices) or changed
+        changed = update_existing_headlines(
+            root / "tolls_v3_app_ready.json", headlines_from_matrices(matrix_path, matrices)) or changed
     changed = remove_zero_cost_matrix_edges(matrix_path) or changed
+    warn_if_old_year()
     if changed:
         regenerate_manifest(root)
     return 0

@@ -21,7 +21,7 @@ import time
 import unicodedata
 import urllib.error
 import urllib.request
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Callable
@@ -30,6 +30,7 @@ from zoneinfo import ZoneInfo
 
 OPET_API_BASE = "https://api.opet.com.tr/api"
 AYTEMIZ_GASOLINE_URL = "https://www.aytemiz.com.tr/akaryakit-fiyatlari/benzin-fiyatlari"
+AYTEMIZ_LPG_URL = "https://www.aytemiz.com.tr/akaryakit-fiyatlari/lpg-fiyatlari"
 HASANADIGUZEL_API = "https://hasanadiguzel.com.tr/api/akaryakit/sehir={sehir}"
 HASANADIGUZEL_SEHIR = "ISTANBUL"
 # 1 Kas 2026: Hasan Adigüzel'in Otogaz alanı boş geliyordu ve LPG aylarca son
@@ -49,6 +50,9 @@ MAX_SOURCE_AGE = timedelta(days=3)
 # yayına girdi. Gerçek büyük zamlar için insan onayı gerekir: workflow'u
 # "allow_large_fuel_change" ile elle çalıştırmak (ALLOW_LARGE_FUEL_CHANGE=1).
 MAX_PRICE_CHANGE_RATIO = 0.15
+# Büyük bir değişimi ikinci bağımsız kaynak da bu kadar yakın gösteriyorsa gerçektir.
+CONFIRMATION_TOLERANCE = 0.05
+FUEL_LABELS = {"gasoline": "Benzin", "diesel": "Motorin", "lpg": "LPG"}
 ALLOW_LARGE_CHANGE = os.getenv("ALLOW_LARGE_FUEL_CHANGE", "").strip().lower() in {"1", "true", "yes"}
 DOWNLOAD_ATTEMPTS = 3
 DOWNLOAD_TIMEOUT_SECONDS = 90
@@ -243,6 +247,66 @@ def fetch_po_lpg() -> float | None:
         return None
 
 
+def parse_aytemiz_lpg(payload: str) -> float:
+    """Aytemiz'in LPG tablosundaki İstanbul satırlarının ortalaması."""
+    values: list[float] = []
+    for row in re.findall(r"<tr[^>]*>(.*?)(?=<tr|</tbody>)", payload, flags=re.IGNORECASE | re.DOTALL):
+        cells = [_strip_html(cell) for cell in re.findall(
+            r"<t[dh]\b[^>]*>(.*?)(?=<(?:t[dh]|tr|/tbody)|$)", row, flags=re.IGNORECASE | re.DOTALL
+        )]
+        label = next((index for index, cell in enumerate(cells) if "istanbul" in normalized_label(cell)), None)
+        if label is None:
+            continue
+        price = next((value for cell in cells[label + 1:] if (value := parse_price(cell)) is not None), None)
+        if price is not None:
+            values.append(price)
+    if not values:
+        raise DataValidationError("Aytemiz LPG table has no Istanbul price")
+    lpg = round(statistics.fmean(values), 2)
+    if not MIN_PRICE <= lpg <= MAX_PRICE:
+        raise DataValidationError(f"Aytemiz LPG price {lpg} is implausible")
+    return lpg
+
+
+def fetch_aytemiz_lpg() -> float | None:
+    try:
+        return parse_aytemiz_lpg(fetch_bytes(AYTEMIZ_LPG_URL, attempts=2, timeout=30).decode("utf-8", errors="replace"))
+    except Exception as error:
+        print(f"Aytemiz LPG fetch failed: {error}")
+        return None
+
+
+def is_large_change(old: Any, new: float) -> bool:
+    return isinstance(old, (int, float)) and old > 0 and abs(new - old) / old > MAX_PRICE_CHANGE_RATIO
+
+
+def agrees(first: float, second: float) -> bool:
+    return abs(first - second) / max(first, second) <= CONFIRMATION_TOLERANCE
+
+
+def select_verified_lpg(previous: dict[str, Any] | None, held: list[str]) -> float | None:
+    """LPG'yi seçer; büyük değişimi ikinci kaynak doğrulamazsa eski değeri korur.
+
+    2 Kasım–3 Aralık 2026 arızası: LPG 40,90 → 50,40 olunca bütün yakıt akışı bir ay durdu.
+    """
+    old = (previous or {}).get("lpg")
+    seen: list[float] = []
+    for fetch in (fetch_po_lpg, fetch_aytemiz_lpg, lambda: fetch_hasanadiguzel().get("lpg")):
+        value = fetch()
+        if value is None:
+            continue
+        if ALLOW_LARGE_CHANGE or not is_large_change(old, value):
+            return value
+        if any(agrees(value, other) for other in seen):
+            print(f"LPG {old} → {seen[0]}: büyük değişim iki kaynakta da var, kabul edildi")
+            return seen[0]
+        seen.append(value)
+    if seen:
+        held.append(f"LPG {old} ₺'de tutuldu (kaynak {seen[0]} ₺ diyor, ikinci kaynak doğrulamadı)")
+        return float(old)
+    return None
+
+
 def load_previous_lpg(path: Path) -> float:
     try:
         value = json.loads(path.read_text(encoding="utf-8")).get("lpg")
@@ -324,7 +388,7 @@ def build_payloads(compact: CompactPrices, districts: list[dict[str, Any]], *, s
         "source": source, "sourceUrl": source_url, "confidence": "provider_recommended_price",
         "notes": [
             "Provider prices are recommended pump prices; individual stations may differ.",
-            "LPG comes from Petrol Ofisi's Istanbul table; it is preserved from the last verified value when no provider value is available.",
+            "LPG comes from Petrol Ofisi's Istanbul table (Aytemiz as second source); it is preserved from the last verified value when no provider value is available.",
             "Candidate data is range, coverage, freshness and change-rate validated before publication.",
         ], "districtPrices": districts,
     }
@@ -343,23 +407,88 @@ def fetch_opet_prices(lpg: float) -> tuple[CompactPrices, list[dict[str, Any]]]:
     return build_compact_prices(districts, lpg, parse_opet_date(source_date)), districts
 
 
-def select_verified_prices(lpg: float, previous: dict[str, Any] | None) -> tuple[CompactPrices, list[dict[str, Any]], str, str]:
-    """Prefer OPET, but use Aytemiz if OPET is stale or otherwise invalid."""
-    try:
-        compact, districts = fetch_opet_prices(lpg)
-        validate_candidate(compact, districts, previous=previous)
-        return compact, districts, "OPET public fuel price API", "https://www.opet.com.tr/akaryakit-fiyatlari"
-    except Exception as opet_error:
-        print(f"OPET candidate rejected: {opet_error}")
+def hold_field(
+    compact: CompactPrices, districts: list[dict[str, Any]], field: str,
+    previous: dict[str, Any], previous_rich: dict[str, Any] | None,
+) -> tuple[CompactPrices, list[dict[str, Any]]]:
+    """Doğrulanamayan yakıtı hem İstanbul özetinde hem il tablosunda eski değerinde tutar."""
+    by_province: dict[str, list[float]] = {}
+    for item in (previous_rich or {}).get("districtPrices", []):
+        value = item.get(field)
+        if isinstance(value, (int, float)) and value > 0:
+            by_province.setdefault(normalized_label(item.get("provinceName", "")), []).append(float(value))
+    kept = []
+    for item in districts:
+        values = by_province.get(normalized_label(item.get("provinceName", "")))
+        # İl eskiden yoksa boş bırakılır; uygulama o ilde genel fiyata düşer.
+        kept.append({**item, field: round(statistics.fmean(values), 2) if values else None})
+    return replace(compact, **{field: float(previous[field])}), kept
+
+
+def select_verified_prices(
+    lpg: float, previous: dict[str, Any] | None,
+    previous_rich: dict[str, Any] | None = None, held: list[str] | None = None,
+) -> tuple[CompactPrices, list[dict[str, Any]], str, str]:
+    """Prefer OPET, but use Aytemiz if OPET is stale, invalid or implausibly different.
+
+    Büyük değişim: iki sağlayıcı aynı şeyi söylüyorsa yayınlanır; söylemiyorsa YALNIZCA o
+    yakıt eski değerinde kalır, diğerleri güncellenir.
+    """
+    held = held if held is not None else []
+    old = previous or {}
+
+    def aytemiz() -> tuple[CompactPrices, list[dict[str, Any]]]:
+        rows, last_update = fetch_aytemiz_prices()
+        return build_compact_prices(rows, lpg, last_update), rows
+
+    providers = (
+        (lambda: fetch_opet_prices(lpg), "OPET public fuel price API", "https://www.opet.com.tr/akaryakit-fiyatlari"),
+        (aytemiz, "Aytemiz official public price table (OPET fallback)", AYTEMIZ_GASOLINE_URL),
+    )
+    usable, errors = [], []
+    for fetch, source, url in providers:
         try:
-            districts, last_update = fetch_aytemiz_prices()
-            compact = build_compact_prices(districts, lpg, last_update)
-            validate_candidate(compact, districts, previous=previous)
-            return compact, districts, "Aytemiz official public price table (OPET fallback)", AYTEMIZ_GASOLINE_URL
-        except Exception as fallback_error:
-            raise RuntimeError(
-                f"both price providers failed validation; no files changed: OPET={opet_error}; Aytemiz={fallback_error}"
-            ) from fallback_error
+            compact, districts = fetch()
+            # Değişim oranı aşağıda yakıt yakıt ele alınır; burada tazelik, kapsam ve aralık.
+            validate_candidate(compact, districts, previous=None)
+        except Exception as error:
+            print(f"{source} rejected: {error}")
+            errors.append(f"{source}={error}")
+            continue
+        large = [field for field in ("gasoline", "diesel")
+                 if is_large_change(old.get(field), getattr(compact, field))]
+        if ALLOW_LARGE_CHANGE or not large:
+            return compact, districts, source, url
+        usable.append((compact, districts, source, url, large))
+    if not usable:
+        raise RuntimeError(f"both price providers failed validation; no files changed: {'; '.join(errors)}")
+
+    compact, districts, source, url, large = usable[0]
+    for field in large:
+        value = getattr(compact, field)
+        if len(usable) > 1 and agrees(value, getattr(usable[1][0], field)):
+            print(f"{FUEL_LABELS[field]} {old[field]} → {value}: büyük değişim iki kaynakta da var, kabul edildi")
+            continue
+        compact, districts = hold_field(compact, districts, field, old, previous_rich)
+        held.append(f"{FUEL_LABELS[field]} {old[field]} ₺'de tutuldu (kaynak {value} ₺ diyor, ikinci kaynak doğrulamadı)")
+    return compact, districts, source, url
+
+
+def report_held(held: list[str]) -> None:
+    if not held:
+        return
+    message = "; ".join(held)
+    print(f"::warning::{message}")
+    if output := os.getenv("GITHUB_OUTPUT"):
+        with open(output, "a", encoding="utf-8") as handle:
+            handle.write(f"uyari={message}\n")
+
+
+def read_json(path: Path) -> dict[str, Any] | None:
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return None
 
 
 def main() -> int:
@@ -369,15 +498,15 @@ def main() -> int:
     output_dir = Path(args.output_dir).resolve()
     output_dir.mkdir(parents=True, exist_ok=True)
     previous_path = output_dir / "fuel_prices.json"
-    try:
-        previous = json.loads(previous_path.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError):
-        previous = None
-    lpg = fetch_po_lpg() or fetch_hasanadiguzel().get("lpg") or load_previous_lpg(previous_path)
-    compact, districts, source, source_url = select_verified_prices(lpg, previous)
+    previous = read_json(previous_path)
+    held: list[str] = []
+    lpg = select_verified_lpg(previous, held) or load_previous_lpg(previous_path)
+    compact, districts, source, source_url = select_verified_prices(
+        lpg, previous, read_json(output_dir / "fuel_prices_tr_v1.json"), held)
     compact_payload, rich_payload = build_payloads(compact, districts, source=source, source_url=source_url)
     write_json_atomic(output_dir / "fuel_prices.json", compact_payload)
     write_json_atomic(output_dir / "fuel_prices_tr_v1.json", rich_payload)
+    report_held(held)
     print(f"Published verified fuel data: {source}; gasoline={compact.gasoline}, diesel={compact.diesel}, lpg={compact.lpg}")
     return 0
 

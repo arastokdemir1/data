@@ -14,6 +14,8 @@ on:
 
 permissions:
   contents: write
+  issues: write     # bozulunca haber ver
+  actions: read     # üst üste kaç koşu bozuk
 
 concurrency:
   # Both pricing writers target main; serialize them across workflows.
@@ -42,6 +44,8 @@ jobs:
         run: python3 -m unittest discover -s tests -v
 
       - name: Generate dynamic pricing JSON
+        id: guncelle
+        timeout-minutes: 7
         env:
           ALLOW_LARGE_FUEL_CHANGE: ${{ inputs.allow_large_fuel_change && '1' || '0' }}
         run: python3 scripts/update_all_pricing_data.py --root .
@@ -64,5 +68,20 @@ jobs:
             echo "No verified fuel-price change to commit."
           else
             git commit -m "Update verified pricing data"
-            git push
+            # GitHub'ın geçici sunucu hatası (26 Ekim) koşuyu düşürmesin.
+            for deneme in 1 2 3; do
+              git push && exit 0
+              sleep $((deneme * 10))
+            done
+            exit 1
           fi
+
+      - name: Report health
+        if: always()
+        continue-on-error: true   # haber verilemezse veri akışı bozuk sayılmasın
+        env:
+          GH_TOKEN: ${{ github.token }}
+          UYARI: ${{ steps.guncelle.outputs.uyari }}
+        run: |
+          python3 scripts/report_health.py --workflow update-fuel-prices.yml --name "Yakıt fiyatı" \
+            --status "${{ job.status }}" --warning "$UYARI" --threshold 3

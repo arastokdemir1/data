@@ -207,5 +207,36 @@ class UpdaterTests(unittest.TestCase):
         self.assertTrue(toll.bump_version("weird").endswith("-matrix"))
 
 
+class AnadoluO4Tests(unittest.TestCase):
+    """Üç giriş satırının (Gebze OSB, Batı Hereke, Batı İzmit) çıkış sütunu yok."""
+
+    @classmethod
+    def setUpClass(cls):
+        published = json.loads((ROOT / "toll_matrix_tr_v1.json").read_text(encoding="utf-8"))
+        corridor = next(c for c in published["corridors"] if c["id"] == toll.MATRIX_O4)
+        cls.stations = [(s["id"], s["name"]) for s in corridor["stations"]]
+        cls.matrix = extract.extract_triangular_matrix(
+            pdf("anadolu_o4"), cls.stations, rows_without_column=toll.O4_ROWS_WITHOUT_COLUMN)
+
+    def test_values_read_by_hand_from_the_pdf(self):
+        self.assertEqual(self.matrix["anadolu_camlica"]["akinci"],
+                         {"1": 338.0, "2": 390.0, "3": 522.0, "4": 675.0, "5": 811.0, "6": 136.0})
+        self.assertEqual(self.matrix["gebze"]["s_pinar"]["1"], 40.0)
+        self.assertEqual(self.matrix["hendek"]["anadolu_camlica"]["1"], 134.0)
+
+    def test_coverage_and_order(self):
+        self.assertEqual(sum(len(row) for row in self.matrix.values()), 1098)
+        extract.validate_matrix("o4", self.matrix)
+
+    def test_station_without_its_own_row_has_no_invented_price(self):
+        self.assertNotIn("dogu_hereke", self.matrix["anadolu_camlica"])
+
+    def test_changed_station_list_is_rejected(self):
+        shifted = self.stations[1:] + self.stations[:1]
+        with self.assertRaises(extract.MatrixExtractionError):
+            extract.extract_triangular_matrix(
+                pdf("anadolu_o4"), shifted, rows_without_column=toll.O4_ROWS_WITHOUT_COLUMN)
+
+
 if __name__ == "__main__":
     unittest.main()
