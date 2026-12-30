@@ -1,6 +1,6 @@
 {
   "version": "fuel-v2-2026-12-30",
-  "lastUpdated": "2026-12-30T18:03:00Z",
+  "lastUpdated": "2026-12-30T23:37:00Z",
   "currency": "TRY",
   "source": "Aytemiz official public price table (OPET fallback)",
   "sourceUrl": "https://www.aytemiz.com.tr/akaryakit-fiyatlari/benzin-fiyatlari",
@@ -17,7 +17,7 @@
       "districtCode": null,
       "districtName": "Adana",
       "gasoline": 79.13,
-      "diesel": 91.08,
+      "diesel": 87.93,
       "products": {}
     },
     {
@@ -26,7 +26,7 @@
       "districtCode": null,
       "districtName": "Adıyaman",
       "gasoline": 79.47,
-      "diesel": 91.48,
+      "diesel": 88.3,
       "products": {}
     },
     {
@@ -35,7 +35,7 @@
       "districtCode": null,
       "districtName": "Afyonkarahisar",
       "gasoline": 79.4,
-      "diesel": 91.48,
+      "diesel": 88.35,
       "products": {}
     },
     {
@@ -44,7 +44,7 @@
       "districtCode": null,
       "districtName": "Ağrı",
       "gasoline": 79.84,
-      "diesel": 91.88,
+      "diesel": 88.67,
       "products": {}
     },
     {
@@ -53,7 +53,7 @@
       "districtCode": null,
       "districtName": "Aksaray",
       "gasoline": 79.2,
-      "diesel": 91.18,
+      "diesel": 88.0,
       "products": {}
     },
     {
@@ -62,7 +62,7 @@
       "districtCode": null,
       "districtName": "Amasya",
       "gasoline": 78.89,
-      "diesel": 90.88,
+      "diesel": 87.68,
       "products": {}
     },
     {
@@ -71,7 +71,7 @@
       "districtCode": null,
       "districtName": "Ankara",
       "gasoline": 78.29,
-      "diesel": 90.28,
+      "diesel": 87.1,
       "products": {}
     },
     {
@@ -80,7 +80,7 @@
       "districtCode": null,
       "districtName": "Antalya",
       "gasoline": 79.54,
-      "diesel": 91.58,
+      "diesel": 88.41,
       "products": {}
     },
     {
@@ -89,7 +89,7 @@
       "districtCode": null,
       "districtName": "Ardahan",
       "gasoline": 79.36,
-      "diesel": 91.38,
+      "diesel": 88.2,
       "products": {}
     },
     {
@@ -98,7 +98,7 @@
       "districtCode": null,
       "districtName": "Artvin",
       "gasoline": 79.19,
-      "diesel": 91.18,
+      "diesel": 88.01,
       "products": {}
     },
     {
@@ -107,7 +107,7 @@
       "districtCode": null,
       "districtName": "Aydın",
       "gasoline": 78.79,
-      "diesel": 90.78,
+      "diesel": 87.64,
       "products": {}
     },
     {
@@ -116,7 +116,7 @@
       "districtCode": null,
       "districtName": "Balıkesir",
       "gasoline": 78.89,
-      "diesel": 90.88,
+      "diesel": 87.73,
       "products": {}
     },
     {
@@ -125,7 +125,7 @@
       "districtCode": null,
       "districtName": "Bartın",
       "gasoline": 78.61,
-      "diesel": 90.48,
+      "diesel": 87.23,
       "products": {}
     },
     {
@@ -134,7 +134,7 @@
       "districtCode": null,
       "districtName": "Batman",
       "gasoline": 79.77,
-      "diesel": 91.88,
+      "diesel": 88.68,
       "products": {}
     },
     {
@@ -143,7 +143,7 @@
       "districtCode": null,
       "districtName": "Bayburt",
       "gasoline": 79.06,
-      "diesel": 91.18,
+      "diesel": 87.89,
       "products": {}
     },
     {
@@ -152,7 +152,7 @@
       "districtCode": null,
       "districtName": "Bilecik",
       "gasoline": 78.26,
-      "diesel": 90.08,
+      "diesel": 86.85,
       "products": {}
     },
     {
@@ -161,7 +161,7 @@
       "districtCode": null,
       "districtName": "Bingöl",
       "gasoline": 79.86,
-      "diesel": 91.98,
+      "diesel": 88.77,
       "products": {}
     },
     {
@@ -170,7 +170,7 @@
       "districtCode": null,
       "districtName": "Bitlis",
       "gasoline": 79.91,
-      "diesel": 91.98,
+      "diesel": 88.83,
       "products": {}
     },
     {
@@ -179,7 +179,7 @@
       "districtCode": null,
       "districtName": "Bolu",
       "gasoline": 78.38,
-      "diesel": 90.08,
+      "diesel": 86.97,
       "products": {}
     },
     {
@@ -188,7 +188,7 @@
       "districtCode": null,
       "districtName": "Burdur",
       "gasoline": 79.35,
-      "diesel": 91.48,
+      "diesel": 88.25,
       "products": {}
     },
     {
@@ -197,7 +197,7 @@
       "districtCode": null,
       "districtName": "Bursa",
       "gasoline": 78.38,
-      "diesel": 90.18,
+      "diesel": 86.99,
       "products": {}
     },
     {
@@ -206,7 +206,7 @@
       "districtCode": null,
       "districtName": "Çanakkale",
       "gasoline": 78.95,
-      "diesel": 90.88,
+      "diesel": 87.77,
       "products": {}
     },
     {
@@ -215,7 +215,7 @@
       "districtCode": null,
       "districtName": "Çankırı",
       "gasoline": 78.7,
-      "diesel": 90.68,
+      "diesel": 87.51,
       "products": {}
     },
     {
@@ -224,7 +224,7 @@
       "districtCode": null,
       "districtName": "Çorum",
       "gasoline": 78.9,
-      "diesel": 90.88,
+      "diesel": 87.68,
       "products": {}
     },
     {
@@ -233,7 +233,7 @@
       "districtCode": null,
       "districtName": "Denizli",
       "gasoline": 79.05,
-      "diesel": 91.08,
+      "diesel": 87.92,
       "products": {}
     },
     {
@@ -242,7 +242,7 @@
       "districtCode": null,
       "districtName": "Diyarbakır",
       "gasoline": 79.76,
-      "diesel": 91.88,
+      "diesel": 88.68,
       "products": {}
     },
     {
@@ -251,7 +251,7 @@
       "districtCode": null,
       "districtName": "Düzce",
       "gasoline": 78.22,
-      "diesel": 89.98,
+      "diesel": 86.82,
       "products": {}
     },
     {
@@ -260,7 +260,7 @@
       "districtCode": null,
       "districtName": "Edirne",
       "gasoline": 78.42,
-      "diesel": 90.38,
+      "diesel": 87.25,
       "products": {}
     },
     {
@@ -269,7 +269,7 @@
       "districtCode": null,
       "districtName": "Elazığ",
       "gasoline": 79.91,
-      "diesel": 91.88,
+      "diesel": 88.81,
       "products": {}
     },
     {
@@ -278,7 +278,7 @@
       "districtCode": null,
       "districtName": "Erzincan",
       "gasoline": 79.3,
-      "diesel": 91.28,
+      "diesel": 88.13,
       "products": {}
     },
     {
@@ -287,7 +287,7 @@
       "districtCode": null,
       "districtName": "Erzurum",
       "gasoline": 79.35,
-      "diesel": 91.28,
+      "diesel": 88.19,
       "products": {}
     },
     {
@@ -296,7 +296,7 @@
       "districtCode": null,
       "districtName": "Eskişehir",
       "gasoline": 78.57,
-      "diesel": 90.28,
+      "diesel": 87.18,
       "products": {}
     },
     {
@@ -305,7 +305,7 @@
       "districtCode": null,
       "districtName": "Gaziantep",
       "gasoline": 79.27,
-      "diesel": 91.18,
+      "diesel": 88.06,
       "products": {}
     },
     {
@@ -314,7 +314,7 @@
       "districtCode": null,
       "districtName": "Giresun",
       "gasoline": 79.11,
-      "diesel": 91.08,
+      "diesel": 87.95,
       "products": {}
     },
     {
@@ -323,7 +323,7 @@
       "districtCode": null,
       "districtName": "Gümüşhane",
       "gasoline": 79.07,
-      "diesel": 90.98,
+      "diesel": 87.89,
       "products": {}
     },
     {
@@ -332,7 +332,7 @@
       "districtCode": null,
       "districtName": "Hakkari",
       "gasoline": 79.92,
-      "diesel": 91.98,
+      "diesel": 88.83,
       "products": {}
     },
     {
@@ -341,7 +341,7 @@
       "districtCode": null,
       "districtName": "Hatay",
       "gasoline": 79.03,
-      "diesel": 90.98,
+      "diesel": 87.85,
       "products": {}
     },
     {
@@ -350,7 +350,7 @@
       "districtCode": null,
       "districtName": "Iğdır",
       "gasoline": 79.84,
-      "diesel": 91.88,
+      "diesel": 88.66,
       "products": {}
     },
     {
@@ -359,7 +359,7 @@
       "districtCode": null,
       "districtName": "Isparta",
       "gasoline": 79.4,
-      "diesel": 91.48,
+      "diesel": 88.31,
       "products": {}
     },
     {
@@ -368,7 +368,7 @@
       "districtCode": null,
       "districtName": "İstanbul / Anadolu",
       "gasoline": 77.14,
-      "diesel": 88.98,
+      "diesel": 85.91,
       "products": {}
     },
     {
@@ -377,7 +377,7 @@
       "districtCode": null,
       "districtName": "İstanbul / Avrupa",
       "gasoline": 77.29,
-      "diesel": 89.18,
+      "diesel": 86.03,
       "products": {}
     },
     {
@@ -386,7 +386,7 @@
       "districtCode": null,
       "districtName": "İzmir",
       "gasoline": 78.58,
-      "diesel": 90.48,
+      "diesel": 87.41,
       "products": {}
     },
     {
@@ -395,7 +395,7 @@
       "districtCode": null,
       "districtName": "Kahramanmaraş",
       "gasoline": 79.25,
-      "diesel": 91.28,
+      "diesel": 88.09,
       "products": {}
     },
     {
@@ -404,7 +404,7 @@
       "districtCode": null,
       "districtName": "Karabük",
       "gasoline": 78.63,
-      "diesel": 90.48,
+      "diesel": 87.24,
       "products": {}
     },
     {
@@ -413,7 +413,7 @@
       "districtCode": null,
       "districtName": "Karaman",
       "gasoline": 79.18,
-      "diesel": 91.18,
+      "diesel": 88.0,
       "products": {}
     },
     {
@@ -422,7 +422,7 @@
       "districtCode": null,
       "districtName": "Kars",
       "gasoline": 79.36,
-      "diesel": 91.38,
+      "diesel": 88.19,
       "products": {}
     },
     {
@@ -431,7 +431,7 @@
       "districtCode": null,
       "districtName": "Kastamonu",
       "gasoline": 79.0,
-      "diesel": 90.98,
+      "diesel": 87.78,
       "products": {}
     },
     {
@@ -440,7 +440,7 @@
       "districtCode": null,
       "districtName": "Kayseri",
       "gasoline": 79.3,
-      "diesel": 91.28,
+      "diesel": 88.11,
       "products": {}
     },
     {
@@ -449,7 +449,7 @@
       "districtCode": null,
       "districtName": "Kırıkkale",
       "gasoline": 78.6,
-      "diesel": 90.58,
+      "diesel": 87.4,
       "products": {}
     },
     {
@@ -458,7 +458,7 @@
       "districtCode": null,
       "districtName": "Kırklareli",
       "gasoline": 78.41,
-      "diesel": 90.38,
+      "diesel": 87.23,
       "products": {}
     },
     {
@@ -467,7 +467,7 @@
       "districtCode": null,
       "districtName": "Kırşehir",
       "gasoline": 78.64,
-      "diesel": 90.58,
+      "diesel": 87.46,
       "products": {}
     },
     {
@@ -476,7 +476,7 @@
       "districtCode": null,
       "districtName": "Kilis",
       "gasoline": 79.0,
-      "diesel": 90.98,
+      "diesel": 87.83,
       "products": {}
     },
     {
@@ -485,7 +485,7 @@
       "districtCode": null,
       "districtName": "Kocaeli",
       "gasoline": 77.74,
-      "diesel": 89.48,
+      "diesel": 86.35,
       "products": {}
     },
     {
@@ -494,7 +494,7 @@
       "districtCode": null,
       "districtName": "Konya",
       "gasoline": 79.31,
-      "diesel": 91.38,
+      "diesel": 88.26,
       "products": {}
     },
     {
@@ -503,7 +503,7 @@
       "districtCode": null,
       "districtName": "Kütahya",
       "gasoline": 79.25,
-      "diesel": 90.98,
+      "diesel": 87.86,
       "products": {}
     },
     {
@@ -512,7 +512,7 @@
       "districtCode": null,
       "districtName": "Malatya",
       "gasoline": 79.47,
-      "diesel": 91.38,
+      "diesel": 88.29,
       "products": {}
     },
     {
@@ -521,7 +521,7 @@
       "districtCode": null,
       "districtName": "Manisa",
       "gasoline": 78.66,
-      "diesel": 90.58,
+      "diesel": 87.48,
       "products": {}
     },
     {
@@ -530,7 +530,7 @@
       "districtCode": null,
       "districtName": "Mardin",
       "gasoline": 79.78,
-      "diesel": 91.88,
+      "diesel": 88.69,
       "products": {}
     },
     {
@@ -539,7 +539,7 @@
       "districtCode": null,
       "districtName": "Mersin",
       "gasoline": 79.12,
-      "diesel": 91.08,
+      "diesel": 87.92,
       "products": {}
     },
     {
@@ -548,7 +548,7 @@
       "districtCode": null,
       "districtName": "Muğla",
       "gasoline": 79.06,
-      "diesel": 91.08,
+      "diesel": 87.91,
       "products": {}
     },
     {
@@ -557,7 +557,7 @@
       "districtCode": null,
       "districtName": "Muş",
       "gasoline": 79.91,
-      "diesel": 91.88,
+      "diesel": 88.81,
       "products": {}
     },
     {
@@ -566,7 +566,7 @@
       "districtCode": null,
       "districtName": "Nevşehir",
       "gasoline": 79.2,
-      "diesel": 91.18,
+      "diesel": 88.02,
       "products": {}
     },
     {
@@ -575,7 +575,7 @@
       "districtCode": null,
       "districtName": "Niğde",
       "gasoline": 79.12,
-      "diesel": 91.08,
+      "diesel": 87.93,
       "products": {}
     },
     {
@@ -584,7 +584,7 @@
       "districtCode": null,
       "districtName": "Ordu",
       "gasoline": 78.91,
-      "diesel": 90.88,
+      "diesel": 87.68,
       "products": {}
     },
     {
@@ -593,7 +593,7 @@
       "districtCode": null,
       "districtName": "Osmaniye",
       "gasoline": 79.01,
-      "diesel": 90.98,
+      "diesel": 87.84,
       "products": {}
     },
     {
@@ -602,7 +602,7 @@
       "districtCode": null,
       "districtName": "Rize",
       "gasoline": 79.05,
-      "diesel": 90.98,
+      "diesel": 87.87,
       "products": {}
     },
     {
@@ -611,7 +611,7 @@
       "districtCode": null,
       "districtName": "Sakarya",
       "gasoline": 78.06,
-      "diesel": 89.78,
+      "diesel": 86.65,
       "products": {}
     },
     {
@@ -620,7 +620,7 @@
       "districtCode": null,
       "districtName": "Samsun",
       "gasoline": 78.88,
-      "diesel": 90.88,
+      "diesel": 87.67,
       "products": {}
     },
     {
@@ -629,7 +629,7 @@
       "districtCode": null,
       "districtName": "Siirt",
       "gasoline": 79.81,
-      "diesel": 91.88,
+      "diesel": 88.72,
       "products": {}
     },
     {
@@ -638,7 +638,7 @@
       "districtCode": null,
       "districtName": "Sinop",
       "gasoline": 78.94,
-      "diesel": 90.88,
+      "diesel": 87.73,
       "products": {}
     },
     {
@@ -647,7 +647,7 @@
       "districtCode": null,
       "districtName": "Sivas",
       "gasoline": 79.3,
-      "diesel": 91.28,
+      "diesel": 88.09,
       "products": {}
     },
     {
@@ -656,7 +656,7 @@
       "districtCode": null,
       "districtName": "Şanlıurfa",
       "gasoline": 79.45,
-      "diesel": 91.38,
+      "diesel": 88.27,
       "products": {}
     },
     {
@@ -665,7 +665,7 @@
       "districtCode": null,
       "districtName": "Şırnak",
       "gasoline": 79.89,
-      "diesel": 91.98,
+      "diesel": 88.81,
       "products": {}
     },
     {
@@ -674,7 +674,7 @@
       "districtCode": null,
       "districtName": "Tekirdağ",
       "gasoline": 78.01,
-      "diesel": 89.98,
+      "diesel": 86.83,
       "products": {}
     },
     {
@@ -683,7 +683,7 @@
       "districtCode": null,
       "districtName": "Tokat",
       "gasoline": 78.94,
-      "diesel": 90.88,
+      "diesel": 87.73,
       "products": {}
     },
     {
@@ -692,7 +692,7 @@
       "districtCode": null,
       "districtName": "Trabzon",
       "gasoline": 79.04,
-      "diesel": 90.98,
+      "diesel": 87.86,
       "products": {}
     },
     {
@@ -701,7 +701,7 @@
       "districtCode": null,
       "districtName": "Tunceli",
       "gasoline": 79.89,
-      "diesel": 91.88,
+      "diesel": 88.77,
       "products": {}
     },
     {
@@ -710,7 +710,7 @@
       "districtCode": null,
       "districtName": "Uşak",
       "gasoline": 79.06,
-      "diesel": 91.08,
+      "diesel": 87.89,
       "products": {}
     },
     {
@@ -719,7 +719,7 @@
       "districtCode": null,
       "districtName": "Van",
       "gasoline": 79.88,
-      "diesel": 91.88,
+      "diesel": 88.73,
       "products": {}
     },
     {
@@ -728,7 +728,7 @@
       "districtCode": null,
       "districtName": "Yalova",
       "gasoline": 78.02,
-      "diesel": 89.78,
+      "diesel": 86.63,
       "products": {}
     },
     {
@@ -737,7 +737,7 @@
       "districtCode": null,
       "districtName": "Yozgat",
       "gasoline": 78.98,
-      "diesel": 90.88,
+      "diesel": 87.79,
       "products": {}
     }
   ]
