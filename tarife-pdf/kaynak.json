@@ -1,81 +1,100 @@
 {
-  "checkedAt": "2026-12-29T09:01:43+00:00",
+  "checkedAt": "2027-01-01T09:00:16+00:00",
   "files": {
     "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2026Gecis_Ucret/1-15Temmuz-FSM.pdf": {
       "file": "2026-1-15Temmuz-FSM.pdf",
-      "sha256": "432c81143779b91cb293f5993ab4ca64ec7856fd019b0e94577a266a0528df92"
+      "sha256": "f494c51ecf460916c787ea92badc4c9041176710470c0fb3ff0511c85187ce24"
     },
     "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2026Gecis_Ucret/10-CukurovaOtoyoluNigde-Mersin-Adana.pdf": {
       "file": "2026-10-CukurovaOtoyoluNigde-Mersin-Adana.pdf",
-      "sha256": "910102a03ca3b2df4bf4317f1a4cf10301c7b5548fc3372d0c1038b934d8d123"
+      "sha256": "eda60784b871b0e4aa5730372777476710a2ec3f15abda6352b2c629013da957"
     },
     "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2026Gecis_Ucret/11-AvrupaOtoyoluMahmutbey-Edirne.pdf": {
       "file": "2026-11-AvrupaOtoyoluMahmutbey-Edirne.pdf",
-      "sha256": "768a03b042cd8aca5be2669f7d633429c6907bc747421d0867ba5cadf6e631db"
+      "sha256": "8457eb5728ecb28ed6ec71c78c88fa9568b3fec21101f29e89569598412cff38"
     },
     "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2026Gecis_Ucret/12-Gebze-Orhangazi-Izmir.pdf": {
       "file": "2026-12-Gebze-Orhangazi-Izmir.pdf",
-      "sha256": "006eb48a97e90856f8545c86601bcf68b4e4d8ba0fec0311d80cc54c391af1ad"
+      "sha256": "e4e9447b8386972f0fed794882e046ff6043c69b5a7cda3a9f7bcc0de382cee0"
     },
     "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2026Gecis_Ucret/13-YSSKuzeyCevreYolu.pdf": {
       "file": "2026-13-YSSKuzeyCevreYolu.pdf",
-      "sha256": "6ad8fa01fad3bf77e50f8da59ba6b637b30b1207772127ed3f031654be8f87a9"
+      "sha256": "f61bc2fe1bf6d41e1af1fea2affd16b7686c7a7b94d337c3d870d9a522407615"
     },
     "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2026Gecis_Ucret/14-KMOAvrupaKinali-Odayeri.pdf": {
       "file": "2026-14-KMOAvrupaKinali-Odayeri.pdf",
-      "sha256": "b77f767a46564c9274b97bc7dc6cc593687fb0b3f5dc23b55f8430e08ee2061e"
+      "sha256": "c55fe4624cc2c1f5d0d466b5a4ad624df1654c8a44824d64f0d2d751963d8756"
     },
     "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2026Gecis_Ucret/15-KMOAnadoluKurtkoy-Akyazi.pdf": {
       "file": "2026-15-KMOAnadoluKurtkoy-Akyazi.pdf",
-      "sha256": "4c6e5e6d3a69055c1809f3120ae3a4b63d9477f4a074366d739e0889a13a4ba9"
+      "sha256": "f4812822c0f697ae76b78ca8eff6da613d1838c65b2453507cd85b5837dcfd84"
     },
     "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2026Gecis_Ucret/16-Menemen-Aliaga-Candarli.pdf": {
       "file": "2026-16-Menemen-Aliaga-Candarli.pdf",
-      "sha256": "17dd4890bd34c98eb6aadb80bdae5ee962341aba29ee4bff43d45037ba27b8bb"
+      "sha256": "200f2eef05dba6eb0b48f14e1e7bb9cc5237ae62d5cdd26ed95b1eeae2654de0"
     },
     "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2026Gecis_Ucret/17-Ankara-Nigde.pdf": {
       "file": "2026-17-Ankara-Nigde.pdf",
-      "sha256": "c734645dca0060073df67f649272cdcda41c73611249a5a7f30c183e7b994725"
+      "sha256": "4a8893b104bccd71e5eb0cd8c9a3bb8cf481abe985bf8d57efbb0c0968e86283"
     },
     "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2026Gecis_Ucret/18-Malkara-Canakkale.pdf": {
       "file": "2026-18-Malkara-Canakkale.pdf",
-      "sha256": "5278bbd8ed2ba3f917dbf48c074495ae77ea751568c6297b3e380e1b9b1e6ab5"
+      "sha256": "a7c617f6bbacb6356072e7de70f73e54867e9e56ddec1cccea5558deaaa0c673"
     },
     "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2026Gecis_Ucret/19-Aydin-Denizli.pdf": {
       "file": "2026-19-Aydin-Denizli.pdf",
-      "sha256": "ddd3b41e586af58a7f44be574862d4ed2ee1046ac2236bf2e23287c26a866ad9"
+      "sha256": "0981dade5ffb1ba0c55350e90f564e0a3c25fba6cc919cbbbe8a7228f99191e1"
     },
     "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2026Gecis_Ucret/2-Osmangazi.pdf": {
       "file": "2026-2-Osmangazi.pdf",
-      "sha256": "48a76bc5e4139f6a3586f33a42fb79904b0fbfa3ba8ef8d9222ef2538da12cef"
+      "sha256": "d9819e14586cad6c4bb7a2e33e8878fa5891963c81817266b5a9f36436b91cab"
     },
     "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2026Gecis_Ucret/3-YSSKoprusu.pdf": {
       "file": "2026-3-YSSKoprusu.pdf",
-      "sha256": "5e894b657a03c81a844c7a277abe3453f7d2d895bf14981eeba0f4b5a718b99a"
+      "sha256": "44812bedd8c547eef33079ffd1e0266a709c46e0b00c73a296ed9f1a2a2e11c4"
     },
     "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2026Gecis_Ucret/4-1915Canakkale.pdf": {
       "file": "2026-4-1915Canakkale.pdf",
-      "sha256": "e9f623572c7b794fa121cd1b5f19143292c958ee0f2eb27aadc713abfa2758a0"
+      "sha256": "2cfdfedd23aa095c686e9b4218722497d762c80a98c41331604956e22bcad919"
     },
     "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2026Gecis_Ucret/5-AnadoluOtoyoluCamlica-Akinci.pdf": {
       "file": "2026-5-AnadoluOtoyoluCamlica-Akinci.pdf",
-      "sha256": "ebf4e3d7d082fa4f78ec408ac403c9e44bffb75da0cf583f2f043f3f67bce436"
+      "sha256": "d5d47c6d8d3b92cb2103644ab6a03b3f342e8fa567fb103a7643b56d5c0b6057"
     },
     "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2026Gecis_Ucret/6-Izmir-Cesme.pdf": {
       "file": "2026-6-Izmir-Cesme.pdf",
-      "sha256": "7dbc4c7fd3e0050cc9d449041dc2855936823ca996fdd3fe87f79fa2e0f705a7"
+      "sha256": "2145441b82a7058570b21d5304b8c1a683f232d6f3f574014d6852a9dc13afc9"
     },
     "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2026Gecis_Ucret/7-Izmir-Aydin.pdf": {
       "file": "2026-7-Izmir-Aydin.pdf",
-      "sha256": "d5de1b42eef443094081e6c66d4d12f643ce2fb3ef4b39646532b0fbcf7404f4"
+      "sha256": "366a009e91920a9ad498fb84d7f70611523f85ee96993b9bfe0a21cd3dfd6a89"
     },
     "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2026Gecis_Ucret/8-CukurovaOtoyoluAdana-Gaziantep.pdf": {
       "file": "2026-8-CukurovaOtoyoluAdana-Gaziantep.pdf",
-      "sha256": "184330f8137a0bcaefa9520977cb2f0999932b4e00d7fe9ce512b436a83e98b4"
+      "sha256": "4185e824a785263dab82d79a1359b82336b6ccde2974070793d545afe86a496d"
     },
     "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2026Gecis_Ucret/9-CukurovaOtoyoluGaziantep-Sanliurfa.pdf": {
       "file": "2026-9-CukurovaOtoyoluGaziantep-Sanliurfa.pdf",
-      "sha256": "b4cdec4c8b1398c81e7ffa604cd897dbe226cd8b7dea45812d4d85cbeeef08e6"
-    }
+      "sha256": "bdf8ba565de596d26890d1477595965694e4d8ae5bf91a146e1f5fe2a7180d26"
+    },
+    "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2027Gecis_Ucret/1-15Temmuz-FSM.pdf": null,
+    "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2027Gecis_Ucret/10-CukurovaOtoyoluNigde-Mersin-Adana.pdf": null,
+    "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2027Gecis_Ucret/11-AvrupaOtoyoluMahmutbey-Edirne.pdf": null,
+    "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2027Gecis_Ucret/12-Gebze-Orhangazi-Izmir.pdf": null,
+    "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2027Gecis_Ucret/13-YSSKuzeyCevreYolu.pdf": null,
+    "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2027Gecis_Ucret/14-KMOAvrupaKinali-Odayeri.pdf": null,
+    "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2027Gecis_Ucret/15-KMOAnadoluKurtkoy-Akyazi.pdf": null,
+    "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2027Gecis_Ucret/16-Menemen-Aliaga-Candarli.pdf": null,
+    "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2027Gecis_Ucret/17-Ankara-Nigde.pdf": null,
+    "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2027Gecis_Ucret/18-Malkara-Canakkale.pdf": null,
+    "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2027Gecis_Ucret/19-Aydin-Denizli.pdf": null,
+    "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2027Gecis_Ucret/2-Osmangazi.pdf": null,
+    "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2027Gecis_Ucret/3-YSSKoprusu.pdf": null,
+    "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2027Gecis_Ucret/4-1915Canakkale.pdf": null,
+    "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2027Gecis_Ucret/5-AnadoluOtoyoluCamlica-Akinci.pdf": null,
+    "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2027Gecis_Ucret/6-Izmir-Cesme.pdf": null,
+    "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2027Gecis_Ucret/7-Izmir-Aydin.pdf": null,
+    "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2027Gecis_Ucret/8-CukurovaOtoyoluAdana-Gaziantep.pdf": null,
+    "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Otoyollar/OtoyolKopruUcret/2027Gecis_Ucret/9-CukurovaOtoyoluGaziantep-Sanliurfa.pdf": null
   }
 }
