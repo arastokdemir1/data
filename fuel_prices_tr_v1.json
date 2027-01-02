@@ -1,6 +1,6 @@
 {
-  "version": "fuel-v2-2027-01-01",
-  "lastUpdated": "2027-01-01T22:53:00Z",
+  "version": "fuel-v2-2027-01-02",
+  "lastUpdated": "2027-01-02T03:28:00Z",
   "currency": "TRY",
   "source": "Aytemiz official public price table (OPET fallback)",
   "sourceUrl": "https://www.aytemiz.com.tr/akaryakit-fiyatlari/benzin-fiyatlari",
